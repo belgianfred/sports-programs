@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Voetbal op tv</title>
+<title>Sport- en voetbalevenementen</title>
 <style>
   :root { --fond:#eef1f4; --carte:#fff; --texte:#14202b; --doux:#566573; --trait:#dde3e8;
           --entete:#14202b; --proximus:#5c2d91; --telenet:#ffc421; }
@@ -14,10 +14,18 @@
   header { position:sticky; top:0; z-index:2; background:var(--entete); color:#fff; }
   .barre { max-width:900px; margin:auto; padding:10px 14px; display:flex; gap:12px;
            align-items:center; justify-content:space-between; }
-  h1 { font-size:1.1rem; margin:0; white-space:nowrap; }
-  select { font:inherit; font-weight:600; min-height:44px; min-width:0; max-width:60vw; padding:6px 10px;
+  h1 { font-size:1.1rem; line-height:1.2; margin:0; }
+  select { font:inherit; font-weight:600; min-height:44px; min-width:0; max-width:52vw; padding:6px 10px;
            border:0; border-radius:8px; background:#fff; color:var(--texte); }
   select:focus-visible { outline:3px solid var(--telenet); outline-offset:2px; }
+  .jours { max-width:900px; margin:auto; padding:0 14px 10px; display:grid;
+           grid-template-columns:repeat(7,1fr); gap:6px; }
+  .jours button { font:inherit; min-height:48px; padding:4px 0; border:1px solid #45535f; border-radius:8px;
+                  background:#24323e; color:#fff; cursor:pointer; line-height:1.15; }
+  .jours small { display:block; font-size:.78rem; }
+  .jours b { font-size:1.15rem; }
+  .jours button[aria-pressed=true] { background:var(--telenet); border-color:var(--telenet); color:#14202b; }
+  .jours button:focus-visible { outline:3px solid #fff; outline-offset:1px; }
   main { max-width:900px; margin:auto; padding:0 14px 32px; }
   h2 { font-size:1.2rem; margin:24px 0 8px; }
   h2::first-letter { text-transform:uppercase; }
@@ -41,11 +49,24 @@
             font-size:.8rem; font-weight:700; color:var(--doux); }
   .note { background:#fff6da; border:1px solid #ecd383; border-radius:10px;
           padding:10px 14px; margin:12px 0; font-size:.95rem; }
+  .alerte { display:flex; align-items:center; justify-content:center; gap:12px; text-align:center;
+            font-size:1.1rem; font-weight:700; }
+  .alerte svg { flex:none; width:28px; height:28px; }
+  .bouquets { margin:14px 0 0; }
+  .bouquets summary { padding:12px 14px; font-weight:700; cursor:pointer; }
+  .bouquets > div { display:grid; gap:16px; padding:4px 14px 14px; align-items:start; }
+  .bouquets table { width:100%; border-collapse:collapse; }
+  .bouquets caption { text-align:left; padding-bottom:6px; }
+  .bouquets .marque { display:inline-block; padding:4px 12px; }
+  .bouquets th { text-align:left; font-size:.8rem; color:var(--doux); }
+  .bouquets th, .bouquets td { padding:5px 0; border-bottom:1px solid var(--trait); }
+  .bouquets .num { width:58px; font-weight:700; font-variant-numeric:tabular-nums; }
   .rien { color:var(--doux); padding:12px 14px; }
   footer { max-width:900px; margin:auto; padding:0 14px 32px; color:var(--doux); font-size:.88rem; }
   @media (min-width:760px) {
     .match { grid-template-columns:64px 1fr 400px; align-items:center; }
     .chaines { grid-column:3; margin:0; }
+    .bouquets > div { grid-template-columns:1fr 1fr; gap:32px; }
   }
 </style>
 </head>
@@ -53,8 +74,9 @@
 <header><div class="barre">
   <h1 id="titre"></h1>
   <select id="filtre"></select>
-</div></header>
-<main id="liste"></main>
+</div>
+<nav class="jours" id="jours"></nav></header>
+<main><details class="carte bouquets" id="bouquets" hidden></details><div id="liste"></div></main>
 <footer id="pied"></footer>
 
 <script>
@@ -62,24 +84,28 @@
 const LANGUE = "nl";
 
 const TEXTES = {
-  nl: { titre:"Voetbal op tv", filtre:"Kies een dag", tous:"Alle dagen", auj:"Vandaag", demain:"Morgen",
+  nl: { titre:"Sport- en voetbalevenementen", filtre:"Kies een dag", tous:"Alle dagen", auj:"Vandaag", demain:"Morgen",
         rien:"Geen wedstrijden gevonden in de programma's.",
         telenet:"Telenet heeft het programma voor deze dag nog niet gepubliceerd.",
         panne:n => `Het programma van ${n} kon niet worden bijgewerkt. De gegevens kunnen verouderd zijn.`,
         erreur:"Het programma kan niet worden geladen.",
-        heures:"Uur = uur vermeld door Telenet, meestal het begin van de uitzending. Geen uur = niet meegedeeld.",
-        numeros:"Kanaalnummers gecontroleerd", nonVerifie:"niet gecontroleerd",
+        bouquets:"Zenders en kanaalnummers", zender:"Zender",
         ecart:"Een kanaalnummer op deze pagina komt niet meer overeen met de officiële lijst:",
-        maj:"Laatst bijgewerkt", jamais:"nog niet gelezen" },
-  fr: { titre:"Foot à la télé", filtre:"Choisir un jour", tous:"Tous les jours", auj:"Aujourd'hui", demain:"Demain",
+      },
+  fr: { titre:"Événements sport et foot", filtre:"Choisir un jour", tous:"Tous les jours", auj:"Aujourd'hui", demain:"Demain",
         rien:"Aucun match trouvé dans les programmes.",
         telenet:"Telenet n'a pas encore publié le programme de ce jour.",
         panne:n => `Le programme de ${n} n'a pas pu être mis à jour. Les données peuvent être anciennes.`,
         erreur:"Le programme ne peut pas être chargé.",
-        heures:"Heure = heure indiquée par Telenet, en général le début de l'émission. Pas d'heure = non communiquée.",
-        numeros:"Numéros de chaîne vérifiés", nonVerifie:"non vérifié",
+        bouquets:"Chaînes et numéros", zender:"Chaîne",
         ecart:"Un numéro de chaîne de cette page ne correspond plus à la liste officielle :",
-        maj:"Dernière mise à jour", jamais:"pas encore lu" },
+      },
+};
+// Bas de page, en anglais.
+const PIED = {
+  heures:"Time = time listed by Telenet, usually the start of the broadcast. No time = not provided.",
+  maj:"Last updated", jamais:"not read yet",
+  numeros:"Channel numbers checked", nonVerifie:"not checked",
 };
 const T = TEXTES[LANGUE], LOCALE = LANGUE + "-BE";
 const $ = id => document.getElementById(id);
@@ -133,22 +159,71 @@ function carteMatch(m) {
   return r;
 }
 
+function triangle() {
+  const m = document.createElement("template");
+  m.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 22.5 21h-21z" fill="#d3202a" stroke="#d3202a" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v6" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="18.3" r="1.4" fill="#fff"/></svg>`;
+  return m.content.firstChild;
+}
+function alerte(texte) {
+  const a = el("div", "note alerte");
+  a.append(triangle(), el("span", "", texte), triangle());
+  return a;
+}
+
+// Encart : toutes les chaînes de chaque bouquet et leur numéro.
+function tableau(operateur, colonnes, lignes) {
+  const t = el("table", operateur.toLowerCase()), titre = el("caption"), tete = el("tr");
+  titre.append(el("span", "marque", operateur));
+  tete.append(...colonnes.map((c, i) => el("th", i < colonnes.length - 1 ? "num" : "", c)));
+  t.append(titre, tete, ...lignes.map(l => {
+    const r = el("tr");
+    r.append(...l.map((v, i) => el("td", i < l.length - 1 ? "num" : "", v)));
+    return r;
+  }));
+  return t;
+}
+function encart(c) {
+  if (!c) return;
+  const d = el("div");
+  d.append(tableau("Proximus", ["NL", "FR", T.zender], c.proximus.map(x => [x.nl, x.fr, x.nom])),
+           tableau("Telenet", ["Nr", T.zender], c.telenet.map(x => [x.numero, x.nom])));
+  $("bouquets").append(el("summary", "", T.bouquets), d);
+  $("bouquets").hidden = false;
+}
+
 function afficher(p) {
+  encart(p.chaines);
   const jours = [...new Set([AUJ, ...p.matchs.map(m => m.date).filter(d => d >= AUJ)])].sort();
+  const semaine = [0, 1, 2, 3, 4, 5, 6].map(jourBruxelles);
   const filtre = $("filtre");
-  filtre.append(new Option(T.tous, ""), ...jours.map(j => new Option(nomJour(j), j)));
+  filtre.append(new Option(T.tous, ""),
+    ...[...new Set([...jours, ...semaine])].sort().map(j => new Option(nomJour(j), j)));
+  const boutons = semaine.map(j => {
+    const b = el("button"), d = new Date(j + "T12:00:00Z");
+    b.type = "button";
+    b.setAttribute("aria-label", nomJour(j));
+    b.append(el("small", "", new Intl.DateTimeFormat(LOCALE, { weekday:"short", timeZone:"UTC" }).format(d)),
+             el("b", "", d.getUTCDate()));
+    b.addEventListener("click", () => {  // un second appui revient à tous les jours
+      filtre.value = filtre.value === j ? "" : j;
+      filtre.dispatchEvent(new Event("change"));
+    });
+    return b;
+  });
+  $("jours").append(...boutons);
 
   function dessiner() {
     const liste = $("liste");
     liste.replaceChildren();
+    boutons.forEach((b, i) => b.setAttribute("aria-pressed", filtre.value === semaine[i]));
     for (const [cle, nom] of [["proximus", "Proximus"], ["telenet", "Telenet"]])
       if (!p.sources[cle].ok) liste.append(el("div", "note", T.panne(nom)));
     const v = window.VERIFICATION;
     if (v && v.problemes.length) liste.append(el("div", "note", `${T.ecart} ${v.problemes.join(" ; ")}`));
-    for (const j of jours.filter(j => !filtre.value || j === filtre.value)) {
+    for (const j of filtre.value ? [filtre.value] : jours) {
       const section = el("section");
       section.append(el("h2", "", nomJour(j)));
-      if (j > p.sources.telenet.jusqu_au) section.append(el("div", "note", T.telenet));
+      if (j > p.sources.telenet.jusqu_au) section.append(alerte(T.telenet));
       const groupes = new Map();
       for (const m of p.matchs.filter(m => m.date === j)) {
         if (!groupes.has(m.competition)) groupes.set(m.competition, []);
@@ -167,12 +242,12 @@ function afficher(p) {
   dessiner();
 
   const quand = s => s.lu_le
-    ? new Date(s.lu_le).toLocaleString(LOCALE, { dateStyle:"short", timeStyle:"short", timeZone:"Europe/Brussels" })
-    : T.jamais;
-  $("pied").append(el("p", "", T.heures),
-    el("p", "", `${T.maj}: Proximus ${quand(p.sources.proximus)} · Telenet ${quand(p.sources.telenet)}`));
-  const v = window.VERIFICATION, etat = ok => ok ? quand({ lu_le: v.le }) : T.nonVerifie;
-  $("pied").append(el("p", "", `${T.numeros}: Proximus ${etat(v && v.proximus)} · Telenet ${etat(v && v.telenet)}`));
+    ? new Date(s.lu_le).toLocaleString("en-GB", { dateStyle:"short", timeStyle:"short", timeZone:"Europe/Brussels" })
+    : PIED.jamais;
+  $("pied").append(el("p", "", PIED.heures),
+    el("p", "", `${PIED.maj}: Proximus ${quand(p.sources.proximus)} · Telenet ${quand(p.sources.telenet)}`));
+  const v = window.VERIFICATION, etat = ok => ok ? quand({ lu_le: v.le }) : PIED.nonVerifie;
+  $("pied").append(el("p", "", `${PIED.numeros}: Proximus ${etat(v && v.proximus)} · Telenet ${etat(v && v.telenet)}`));
 }
 
 document.documentElement.lang = LANGUE;

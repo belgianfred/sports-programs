@@ -337,7 +337,11 @@ def construire(sources, maintenant, ancien):
         dernier += timedelta(days=6 - dernier.weekday())
     etat["telenet"]["jusqu_au"] = dernier.isoformat()
     matchs, n = fusionner(brut["proximus"], brut["telenet"])
-    return {"sources": etat, "matchs": matchs, "brut": brut}, erreurs, notes + n
+    chaines = {
+        "proximus": [{"nom": nom, "nl": nl, "fr": fr} for nom, (nl, fr) in CHAINES_PROXIMUS.items()],
+        "telenet": [{"nom": nom, "numero": numero} for nom, numero in CHAINES_TELENET.items()],
+    }
+    return {"sources": etat, "chaines": chaines, "matchs": matchs, "brut": brut}, erreurs, notes + n
 
 
 def ecrire(programme):
