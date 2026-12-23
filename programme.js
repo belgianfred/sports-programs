@@ -2,13 +2,121 @@ window.PROGRAMME = {
  "sources": {
   "proximus": {
    "ok": true,
-   "lu_le": "2026-12-23T20:21+01:00"
+   "lu_le": "2026-12-23T20:38+01:00"
   },
   "telenet": {
    "ok": true,
-   "lu_le": "2026-12-23T20:21+01:00",
+   "lu_le": "2026-12-23T20:38+01:00",
    "jusqu_au": "2026-12-27"
   }
+ },
+ "chaines": {
+  "proximus": [
+   {
+    "nom": "Pickx+ Sports 1",
+    "nl": 101,
+    "fr": 351
+   },
+   {
+    "nom": "Pickx+ Sports 2",
+    "nl": 102,
+    "fr": 352
+   },
+   {
+    "nom": "Pickx+ Sports 3",
+    "nl": 103,
+    "fr": 353
+   },
+   {
+    "nom": "Pickx+ Sports 4",
+    "nl": 104,
+    "fr": 354
+   },
+   {
+    "nom": "Pickx+ Sports 5",
+    "nl": 105,
+    "fr": 355
+   },
+   {
+    "nom": "Pickx+ Sports 6",
+    "nl": 106,
+    "fr": 356
+   },
+   {
+    "nom": "Pickx+ Sports 7",
+    "nl": 107,
+    "fr": 357
+   },
+   {
+    "nom": "Pickx+ Sports 8",
+    "nl": 108,
+    "fr": 358
+   },
+   {
+    "nom": "Pickx+ Sports 9",
+    "nl": 109,
+    "fr": 359
+   },
+   {
+    "nom": "Pickx+ Sports 10",
+    "nl": 110,
+    "fr": 360
+   },
+   {
+    "nom": "DAZN Pro League 1",
+    "nl": 111,
+    "fr": 361
+   },
+   {
+    "nom": "DAZN Pro League 2",
+    "nl": 112,
+    "fr": 362
+   },
+   {
+    "nom": "DAZN 1",
+    "nl": 121,
+    "fr": 371
+   },
+   {
+    "nom": "DAZN 2",
+    "nl": 122,
+    "fr": 372
+   }
+  ],
+  "telenet": [
+   {
+    "nom": "Play Sports 1",
+    "numero": 200
+   },
+   {
+    "nom": "Play Sports 2",
+    "numero": 201
+   },
+   {
+    "nom": "Play Sports 3",
+    "numero": 202
+   },
+   {
+    "nom": "Play Sports 4",
+    "numero": 203
+   },
+   {
+    "nom": "Play Sports 5",
+    "numero": 204
+   },
+   {
+    "nom": "Play Sports Golf",
+    "numero": 205
+   },
+   {
+    "nom": "Play Sports 6",
+    "numero": 206
+   },
+   {
+    "nom": "Play Sports 7",
+    "numero": 207
+   }
+  ]
  },
  "matchs": [
   {
