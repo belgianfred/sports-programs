@@ -4,10 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Sport- en voetbalevenementen</title>
+<title>FOOTBALL 702 QUELLIN</title>
 <style>
   :root { --fond:#eef1f4; --carte:#fff; --texte:#14202b; --doux:#566573; --trait:#dde3e8;
-          --entete:#14202b; --proximus:#5c2d91; --telenet:#ffc421; }
+          --entete:#14202b; --proximus:#5c2d91; --telenet:#ffc421;
+          --sous-titre:#f7f9fa; --note:#fff6da; --note-trait:#ecd383; --menu:#1259a8; color-scheme:light; }
+  :root[data-theme=sombre] { --fond:#0f161d; --carte:#1b252e; --texte:#eef2f5; --doux:#a9b6c1; --trait:#33414d;
+          --entete:#070c11; --proximus:#7a45b5; --sous-titre:#232f3a; --note:#3d3212; --note-trait:#7a6420;
+          --menu:#1c66b8; color-scheme:dark; }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--fond); color:var(--texte);
          font:16px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
@@ -16,7 +20,10 @@
            align-items:center; justify-content:space-between; }
   h1 { font-size:1.1rem; line-height:1.2; margin:0; }
   select { font:inherit; font-weight:600; min-height:44px; min-width:0; max-width:52vw; padding:6px 10px;
-           border:0; border-radius:8px; background:#fff; color:var(--texte); }
+           border:0; border-radius:8px; background:#fff; color:#14202b; color-scheme:light; }
+  #theme { flex:none; width:44px; height:44px; margin-right:auto; padding:0; border:1px solid #45535f; border-radius:8px;
+           background:#24323e; font-size:1.25rem; line-height:1; cursor:pointer; }
+  #theme:focus-visible { outline:3px solid #fff; outline-offset:1px; }
   select:focus-visible { outline:3px solid var(--telenet); outline-offset:2px; }
   .jours { max-width:900px; margin:auto; padding:0 14px 10px; display:grid;
            grid-template-columns:repeat(7,1fr); gap:6px; }
@@ -32,7 +39,7 @@
   .carte { background:var(--carte); border:1px solid var(--trait); border-radius:10px;
            margin-bottom:12px; overflow:hidden; }
   h3 { margin:0; padding:9px 14px; font-size:.9rem; color:var(--doux);
-       background:#f7f9fa; border-bottom:1px solid var(--trait); }
+       background:var(--sous-titre); border-bottom:1px solid var(--trait); }
   .match { display:grid; grid-template-columns:58px 1fr; gap:4px 10px; padding:12px 14px; }
   .match + .match { border-top:1px solid var(--trait); }
   .heure { font-weight:700; font-variant-numeric:tabular-nums; }
@@ -47,21 +54,22 @@
   .telenet .marque { background:var(--telenet); color:#14202b; }
   .langue { border:1px solid var(--doux); border-radius:5px; padding:1px 6px;
             font-size:.8rem; font-weight:700; color:var(--doux); }
-  .note { background:#fff6da; border:1px solid #ecd383; border-radius:10px;
+  .note { background:var(--note); border:1px solid var(--note-trait); border-radius:10px;
           padding:10px 14px; margin:12px 0; font-size:.95rem; }
   .alerte { display:flex; align-items:center; justify-content:center; gap:12px; text-align:center;
             font-size:1.1rem; font-weight:700; }
   .alerte svg { flex:none; width:28px; height:28px; }
   .bouquets { margin:14px 0 0; }
-  .bouquets summary { padding:12px 14px; font-weight:700; cursor:pointer; }
-  .bouquets > div { display:grid; gap:16px; padding:4px 14px 14px; align-items:start; }
+  .bouquets summary { padding:12px 14px; font-weight:700; cursor:pointer; background:var(--menu); color:#fff; }
+  .bouquets summary:focus-visible { outline:3px solid var(--telenet); outline-offset:-3px; }
+  .bouquets > div { display:grid; gap:16px; padding:14px; align-items:start; }
   .bouquets table { width:100%; border-collapse:collapse; }
   .bouquets caption { text-align:left; padding-bottom:6px; }
   .bouquets .marque { display:inline-block; padding:4px 12px; }
   .bouquets th { text-align:left; font-size:.8rem; color:var(--doux); }
   .bouquets th, .bouquets td { padding:5px 0; border-bottom:1px solid var(--trait); }
   .bouquets .num { width:58px; font-weight:700; font-variant-numeric:tabular-nums; }
-  .rien { color:var(--doux); padding:12px 14px; }
+  .rien { font-weight:700; padding:12px 14px; }
   footer { max-width:900px; margin:auto; padding:0 14px 32px; color:var(--doux); font-size:.88rem; }
   @media (min-width:760px) {
     .match { grid-template-columns:64px 1fr 400px; align-items:center; }
@@ -73,18 +81,23 @@
 <body>
 <header><div class="barre">
   <h1 id="titre"></h1>
+  <button id="theme" type="button"></button>
   <select id="filtre"></select>
 </div>
 <nav class="jours" id="jours"></nav></header>
 <main><details class="carte bouquets" id="bouquets" hidden></details><div id="liste"></div></main>
-<footer id="pied"></footer>
+<footer>
+  <div id="pied"></div>
+  <!-- Compteur de visites LibreCounter : supprimer cette ligne pour l'enlever. -->
+  <img src="https://librecounter.org/counter.svg" referrerpolicy="unsafe-url" width="24" height="24" alt="LibreCounter">
+</footer>
 
 <script>
 // Langue des textes de la page : "nl" ou "fr".
 const LANGUE = "nl";
 
 const TEXTES = {
-  nl: { titre:"Sport- en voetbalevenementen", filtre:"Kies een dag", tous:"Alle dagen", auj:"Vandaag", demain:"Morgen",
+  nl: { titre:"FOOTBALL 702 QUELLIN", sombre:"Donkere modus", clair:"Lichte modus", filtre:"Kies een dag", tous:"Alle dagen", auj:"Vandaag", demain:"Morgen",
         rien:"Geen wedstrijden gevonden in de programma's.",
         telenet:"Telenet heeft het programma voor deze dag nog niet gepubliceerd.",
         panne:n => `Het programma van ${n} kon niet worden bijgewerkt. De gegevens kunnen verouderd zijn.`,
@@ -92,7 +105,7 @@ const TEXTES = {
         bouquets:"Zenders en kanaalnummers", zender:"Zender",
         ecart:"Een kanaalnummer op deze pagina komt niet meer overeen met de officiële lijst:",
       },
-  fr: { titre:"Événements sport et foot", filtre:"Choisir un jour", tous:"Tous les jours", auj:"Aujourd'hui", demain:"Demain",
+  fr: { titre:"FOOTBALL 702 QUELLIN", sombre:"Mode sombre", clair:"Mode clair", filtre:"Choisir un jour", tous:"Tous les jours", auj:"Aujourd'hui", demain:"Demain",
         rien:"Aucun match trouvé dans les programmes.",
         telenet:"Telenet n'a pas encore publié le programme de ce jour.",
         panne:n => `Le programme de ${n} n'a pas pu être mis à jour. Les données peuvent être anciennes.`,
@@ -253,6 +266,22 @@ function afficher(p) {
 document.documentElement.lang = LANGUE;
 document.title = $("titre").textContent = T.titre;
 $("filtre").setAttribute("aria-label", T.filtre);
+// Mode clair / sombre, retenu sur l'appareil quand le navigateur le permet.
+function appliquerTheme(sombre) {
+  document.documentElement.dataset.theme = sombre ? "sombre" : "clair";
+  $("theme").textContent = sombre ? "☀️" : "🌙";
+  $("theme").setAttribute("aria-label", sombre ? T.clair : T.sombre);
+  $("theme").title = sombre ? T.clair : T.sombre;
+}
+let themeSombre = false;
+try { themeSombre = localStorage.getItem("theme") === "sombre"; } catch (e) {}
+appliquerTheme(themeSombre);
+$("theme").addEventListener("click", () => {
+  themeSombre = !themeSombre;
+  appliquerTheme(themeSombre);
+  try { localStorage.setItem("theme", themeSombre ? "sombre" : "clair"); } catch (e) {}
+});
+
 function charger(fichier, ok, ko) {
   const s = document.createElement("script");
   s.src = fichier + "?v=" + Date.now();  // évite d'afficher une ancienne version gardée en mémoire
