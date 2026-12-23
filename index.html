@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Voetbal op tv</title>
+<style>
+  :root { --fond:#eef1f4; --carte:#fff; --texte:#14202b; --doux:#566573; --trait:#dde3e8;
+          --entete:#14202b; --proximus:#5c2d91; --telenet:#ffc421; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fond); color:var(--texte);
+         font:16px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+  header { position:sticky; top:0; z-index:2; background:var(--entete); color:#fff; }
+  .barre { max-width:900px; margin:auto; padding:10px 14px; display:flex; gap:12px;
+           align-items:center; justify-content:space-between; }
+  h1 { font-size:1.1rem; margin:0; white-space:nowrap; }
+  select { font:inherit; font-weight:600; min-height:44px; min-width:0; max-width:60vw; padding:6px 10px;
+           border:0; border-radius:8px; background:#fff; color:var(--texte); }
+  select:focus-visible { outline:3px solid var(--telenet); outline-offset:2px; }
+  main { max-width:900px; margin:auto; padding:0 14px 32px; }
+  h2 { font-size:1.2rem; margin:24px 0 8px; }
+  h2::first-letter { text-transform:uppercase; }
+  .carte { background:var(--carte); border:1px solid var(--trait); border-radius:10px;
+           margin-bottom:12px; overflow:hidden; }
+  h3 { margin:0; padding:9px 14px; font-size:.9rem; color:var(--doux);
+       background:#f7f9fa; border-bottom:1px solid var(--trait); }
+  .match { display:grid; grid-template-columns:58px 1fr; gap:4px 10px; padding:12px 14px; }
+  .match + .match { border-top:1px solid var(--trait); }
+  .heure { font-weight:700; font-variant-numeric:tabular-nums; }
+  .heure.vide { color:var(--doux); font-weight:400; }
+  .equipes { font-weight:600; overflow-wrap:anywhere; }
+  .chaines { grid-column:1 / -1; display:grid; gap:6px; margin-top:6px; }
+  .chaine { display:grid; grid-template-columns:74px auto 1fr auto; gap:8px; align-items:center; }
+  .chaine span:nth-child(3) { font-size:.92rem; }
+  .chaine b { font-size:1.25rem; font-variant-numeric:tabular-nums; white-space:nowrap; min-width:2.2em; }
+  .marque { padding:4px 0; border-radius:6px; text-align:center; font-size:.85rem; font-weight:700; }
+  .proximus .marque { background:var(--proximus); color:#fff; }
+  .telenet .marque { background:var(--telenet); color:#14202b; }
+  .langue { border:1px solid var(--doux); border-radius:5px; padding:1px 6px;
+            font-size:.8rem; font-weight:700; color:var(--doux); }
+  .note { background:#fff6da; border:1px solid #ecd383; border-radius:10px;
+          padding:10px 14px; margin:12px 0; font-size:.95rem; }
+  .rien { color:var(--doux); padding:12px 14px; }
+  footer { max-width:900px; margin:auto; padding:0 14px 32px; color:var(--doux); font-size:.88rem; }
+  @media (min-width:760px) {
+    .match { grid-template-columns:64px 1fr 400px; align-items:center; }
+    .chaines { grid-column:3; margin:0; }
+  }
+</style>
+</head>
+<body>
+<header><div class="barre">
+  <h1 id="titre"></h1>
+  <select id="filtre"></select>
+</div></header>
+<main id="liste"></main>
+<footer id="pied"></footer>
+
+<script>
+// Langue des textes de la page : "nl" ou "fr".
+const LANGUE = "nl";
+
+const TEXTES = {
+  nl: { titre:"Voetbal op tv", filtre:"Kies een dag", tous:"Alle dagen", auj:"Vandaag", demain:"Morgen",
+        rien:"Geen wedstrijden gevonden in de programma's.",
+        telenet:"Telenet heeft het programma voor deze dag nog niet gepubliceerd.",
+        panne:n => `Het programma van ${n} kon niet worden bijgewerkt. De gegevens kunnen verouderd zijn.`,
+        erreur:"Het programma kan niet worden geladen.",
+        heures:"Uur = uur vermeld door Telenet, meestal het begin van de uitzending. Geen uur = niet meegedeeld.",
+        numeros:"Kanaalnummers gecontroleerd", nonVerifie:"niet gecontroleerd",
+        ecart:"Een kanaalnummer op deze pagina komt niet meer overeen met de officiële lijst:",
+        maj:"Laatst bijgewerkt", jamais:"nog niet gelezen" },
+  fr: { titre:"Foot à la télé", filtre:"Choisir un jour", tous:"Tous les jours", auj:"Aujourd'hui", demain:"Demain",
+        rien:"Aucun match trouvé dans les programmes.",
+        telenet:"Telenet n'a pas encore publié le programme de ce jour.",
+        panne:n => `Le programme de ${n} n'a pas pu être mis à jour. Les données peuvent être anciennes.`,
+        erreur:"Le programme ne peut pas être chargé.",
+        heures:"Heure = heure indiquée par Telenet, en général le début de l'émission. Pas d'heure = non communiquée.",
+        numeros:"Numéros de chaîne vérifiés", nonVerifie:"non vérifié",
+        ecart:"Un numéro de chaîne de cette page ne correspond plus à la liste officielle :",
+        maj:"Dernière mise à jour", jamais:"pas encore lu" },
+};
+const T = TEXTES[LANGUE], LOCALE = LANGUE + "-BE";
+const $ = id => document.getElementById(id);
+
+function el(balise, classe, texte) {
+  const e = document.createElement(balise);
+  if (classe) e.className = classe;
+  if (texte !== undefined) e.textContent = texte;
+  return e;
+}
+function jourBruxelles(decalage) {
+  const auj = new Intl.DateTimeFormat("en-CA", { timeZone:"Europe/Brussels" }).format(new Date());
+  const d = new Date(auj + "T12:00:00Z");
+  d.setUTCDate(d.getUTCDate() + decalage);
+  return d.toISOString().slice(0, 10);
+}
+const AUJ = jourBruxelles(0), DEMAIN = jourBruxelles(1);
+function nomJour(iso) {
+  const nom = new Intl.DateTimeFormat(LOCALE, { weekday:"long", day:"numeric", month:"long", timeZone:"UTC" })
+    .format(new Date(iso + "T12:00:00Z"));
+  return iso === AUJ ? `${T.auj} – ${nom}` : iso === DEMAIN ? `${T.demain} – ${nom}` : nom;
+}
+
+// Suite de chaînes : "111/112", ou "101–110" quand il y en a plus de deux.
+function plusieurs(valeurs) {
+  return valeurs.length > 2 ? `${valeurs[0]}–${valeurs[valeurs.length - 1]}` : valeurs.join("/");
+}
+function plusieursNoms(noms) {
+  if (noms.length === 1) return noms[0];
+  const famille = noms[0].replace(/ \d+$/, "");
+  return famille + " " + plusieurs(noms.map(n => n.match(/\d+$/)[0]));
+}
+function ligneChaine(operateur, numeros, noms, langue) {
+  const l = el("div", "chaine " + operateur.toLowerCase());
+  l.append(el("span", "marque", operateur), el("b", "", plusieurs(numeros)),
+           el("span", "", plusieursNoms(noms)));
+  if (langue) l.append(el("span", "langue", langue));
+  return l;
+}
+function carteMatch(m) {
+  const r = el("div", "match");
+  r.append(el("div", "heure" + (m.heure ? "" : " vide"), m.heure || "–"),
+           el("div", "equipes", m.equipes ? m.equipes.join(" – ") : m.intitule));
+  const c = el("div", "chaines"), noms = m.proximus.map(x => x.nom);
+  if (noms.length) {
+    c.append(ligneChaine("Proximus", m.proximus.map(x => x.nl), noms, "NL"),
+             ligneChaine("Proximus", m.proximus.map(x => x.fr), noms, "FR"));
+  }
+  for (const x of m.telenet) c.append(ligneChaine("Telenet", [x.numero], [x.nom]));
+  r.append(c);
+  return r;
+}
+
+function afficher(p) {
+  const jours = [...new Set([AUJ, ...p.matchs.map(m => m.date).filter(d => d >= AUJ)])].sort();
+  const filtre = $("filtre");
+  filtre.append(new Option(T.tous, ""), ...jours.map(j => new Option(nomJour(j), j)));
+
+  function dessiner() {
+    const liste = $("liste");
+    liste.replaceChildren();
+    for (const [cle, nom] of [["proximus", "Proximus"], ["telenet", "Telenet"]])
+      if (!p.sources[cle].ok) liste.append(el("div", "note", T.panne(nom)));
+    const v = window.VERIFICATION;
+    if (v && v.problemes.length) liste.append(el("div", "note", `${T.ecart} ${v.problemes.join(" ; ")}`));
+    for (const j of jours.filter(j => !filtre.value || j === filtre.value)) {
+      const section = el("section");
+      section.append(el("h2", "", nomJour(j)));
+      if (j > p.sources.telenet.jusqu_au) section.append(el("div", "note", T.telenet));
+      const groupes = new Map();
+      for (const m of p.matchs.filter(m => m.date === j)) {
+        if (!groupes.has(m.competition)) groupes.set(m.competition, []);
+        groupes.get(m.competition).push(m);
+      }
+      if (!groupes.size) section.append(el("div", "carte rien", T.rien));
+      for (const [competition, matchs] of groupes) {
+        const carte = el("div", "carte");
+        carte.append(el("h3", "", competition), ...matchs.map(carteMatch));
+        section.append(carte);
+      }
+      liste.append(section);
+    }
+  }
+  filtre.addEventListener("change", () => { dessiner(); scrollTo(0, 0); });
+  dessiner();
+
+  const quand = s => s.lu_le
+    ? new Date(s.lu_le).toLocaleString(LOCALE, { dateStyle:"short", timeStyle:"short", timeZone:"Europe/Brussels" })
+    : T.jamais;
+  $("pied").append(el("p", "", T.heures),
+    el("p", "", `${T.maj}: Proximus ${quand(p.sources.proximus)} · Telenet ${quand(p.sources.telenet)}`));
+  const v = window.VERIFICATION, etat = ok => ok ? quand({ lu_le: v.le }) : T.nonVerifie;
+  $("pied").append(el("p", "", `${T.numeros}: Proximus ${etat(v && v.proximus)} · Telenet ${etat(v && v.telenet)}`));
+}
+
+document.documentElement.lang = LANGUE;
+document.title = $("titre").textContent = T.titre;
+$("filtre").setAttribute("aria-label", T.filtre);
+function charger(fichier, ok, ko) {
+  const s = document.createElement("script");
+  s.src = fichier + "?v=" + Date.now();  // évite d'afficher une ancienne version gardée en mémoire
+  s.onload = ok;
+  s.onerror = ko;
+  document.body.append(s);
+}
+const programme = () => charger("programme.js", () => afficher(window.PROGRAMME),
+  () => $("liste").append(el("div", "note", T.erreur)));
+charger("verification.js", programme, programme);
+</script>
+</body>
+</html>
