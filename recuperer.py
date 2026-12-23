@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Lit les calendriers officiels Proximus (Pickx) et Telenet (Play Sports),
-plus les matchs turcs annoncés par Spor Ekranı pour Digiturk. Garde le football, relie chaque match à ses numéros de chaîne en Flandre
-et écrit programme.js, que index.html affiche.
+garde le football, relie chaque match à ses numéros de chaîne en Flandre et écrit programme.js, que index.html affiche.
 
 Aucune dépendance : Python 3.9 ou plus récent suffit.
 """
@@ -18,16 +17,9 @@ from zoneinfo import ZoneInfo
 URL_PROXIMUS = "https://sports.pickx.be/nl/"
 URL_TELENET = ("https://www2.telenet.be/residential/nl/producten/telenet-tv/"
                "play-sports/sportkalender.html")
-URL_DIGITURK = "https://www.sporekrani.com/home/league/"
-LIGUES_DIGITURK = {
-    "trendyol-super-lig": "Trendyol Süper Lig",
-    "trendyol-1.-lig": "Trendyol 1. Lig",
-    "ziraat-turkiye-kupasi-ztk": "Ziraat Türkiye Kupası",
-}
 SORTIE = Path(__file__).resolve().parent / "programme.js"
 PREFIXE = "window.PROGRAMME = "
 BRUXELLES = ZoneInfo("Europe/Brussels")
-ISTANBUL = ZoneInfo("Europe/Istanbul")
 
 # ---------------------------------------------------------------- Chaînes
 # Proximus, Flandre : nom officiel -> (numéro NL, numéro FR)
@@ -49,26 +41,6 @@ CHAINES_TELENET = {
     "Play Sports 6": 206,
     "Play Sports 7": 207,
 }
-# Digiturk Play (Europe) : nom affiché en Turquie -> nom dans l'application.
-# Pas de numéros pour l'instant.
-CHAINES_DIGITURK = {
-    "bein sports 1": "beIN SPORTS INT",
-    "bein sports 2": "beIN SPORTS 2",
-    "bein sports 90+1": "beIN SPORTS 90+1",
-    "bein sports max 1": "beIN SPORTS MAX 1",
-    "bein sports max 2": "beIN SPORTS MAX 2",
-    "a spor": "A Spor",
-    "trt spor": "TRT Spor",
-    "trt spor yildiz": "TRT Spor Yıldız",
-    "ht spor": "HT Spor",
-    "fb tv": "FB TV",
-    "atv": "ATV",
-    "a haber": "A Haber",
-    "trt 1": "TRT 1",
-}
-# beIN SPORTS 3, 4 et 5 n'existent pas dans Digiturk Play : la chaîne exacte est inconnue.
-BEIN_INCONNUE = "beIN SPORTS INT / 2 / MAX 1 / MAX 2"
-
 MOIS = {m: i for i, m in enumerate(
     "januari februari maart april mei juni juli augustus september "
     "oktober november december".split(), 1)}
@@ -260,70 +232,6 @@ def lire_telenet(html, aujourdhui):
     return matchs, []
 
 
-# --------------------------------------------------------------- Digiturk
-class LecteurDigiturk(HTMLParser):
-    """Chaque match est un lien /home/match/ID/AAAA/MM/JJ/... qui contient
-    l'heure, les équipes et les logos des chaînes (nom dans alt)."""
-
-    def __init__(self):
-        super().__init__()
-        self.liens = []
-        self.courant = None
-
-    def handle_starttag(self, tag, attrs):
-        attrs = dict(attrs)
-        if tag == "a":
-            m = re.search(r"/home/match/\d+/(\d{4})/(\d{2})/(\d{2})/", attrs.get("href") or "")
-            self.courant = {"date": tuple(map(int, m.groups())), "textes": [], "logos": []} if m else None
-        elif tag == "img" and self.courant and propre(attrs.get("alt") or ""):
-            self.courant["logos"].append(propre(attrs["alt"]))
-
-    def handle_endtag(self, tag):
-        if tag == "a" and self.courant:
-            self.liens.append(self.courant)
-            self.courant = None
-
-    def handle_data(self, data):
-        if self.courant and propre(data):
-            self.courant["textes"].append(propre(data))
-
-
-def chaine_digiturk(nom):
-    nom = propre(nom).lower().replace("ı", "i").replace("i̇", "i")
-    if re.fullmatch(r"bein sports [345]", nom):
-        return BEIN_INCONNUE
-    return CHAINES_DIGITURK.get(nom)
-
-
-def lire_digiturk(pages, aujourdhui):
-    """pages = {nom de la compétition: html}"""
-    matchs, notes, liens = [], [], 0
-    for competition, html in pages.items():
-        lecteur = LecteurDigiturk()
-        lecteur.feed(html)
-        for lien in lecteur.liens:
-            heure = next((t for t in lien["textes"] if re.fullmatch(r"\d{1,2}[:.]\d{2}", t)), None)
-            equipes = next((e for t in lien["textes"] if (e := separer_equipes(t))), None)
-            if not heure or not equipes:
-                continue
-            liens += 1
-            chaines = list(dict.fromkeys(c for c in map(chaine_digiturk, lien["logos"]) if c))
-            if not chaines:
-                notes.append(f"Digiturk : {' - '.join(equipes)} sur {', '.join(lien['logos'][1:])} "
-                             "(chaîne absente de Digiturk Play), pas affiché")
-                continue
-            h, mn = map(int, re.split("[:.]", heure))
-            quand = datetime(*lien["date"], h, mn, tzinfo=ISTANBUL).astimezone(BRUXELLES)
-            matchs.append({
-                "date": quand.date().isoformat(), "heure": quand.strftime("%H:%M"),
-                "competition": competition, "equipes": equipes,
-                "intitule": " - ".join(equipes), "chaines": chaines,
-            })
-    if not liens:
-        raise ValueError("aucun match turc trouvé : la page a peut-être changé")
-    return matchs, notes
-
-
 # ------------------------------------------------- Reconnaître un même match
 ALIAS = [
     (r"\b(club brugge|fc bruges|club bruges)\b", "clubbrugge"),
@@ -365,7 +273,7 @@ def meme_match(a, b):
 
 
 # ---------------------------------------------------------------- Fusion
-def fusionner(proximus, telenet, digiturk=()):
+def fusionner(proximus, telenet):
     resultat, notes = [], []
     for p in proximus:
         resultat.append({
@@ -391,12 +299,6 @@ def fusionner(proximus, telenet, digiturk=()):
         else:
             notes.append(f"Telenet : {t['date']} {t['intitule']} sur {', '.join(t['chaines'])} "
                          "(hors chaînes 200-207), pas affiché")
-    for d in digiturk:
-        resultat.append({
-            "date": d["date"], "heure": d["heure"], "competition": d["competition"],
-            "equipes": d["equipes"], "intitule": d["intitule"],
-            "proximus": [], "telenet": [], "digiturk": d["chaines"],
-        })
     resultat.sort(key=lambda r: (r["date"], r["heure"] or "99:99"))
     return resultat, notes
 
@@ -432,11 +334,10 @@ def construire(sources, maintenant, ancien):
     if lu:
         dernier += timedelta(days=6 - dernier.weekday())
     etat["telenet"]["jusqu_au"] = dernier.isoformat()
-    matchs, n = fusionner(brut["proximus"], brut["telenet"], brut.get("digiturk", []))
+    matchs, n = fusionner(brut["proximus"], brut["telenet"])
     chaines = {
         "proximus": [{"nom": nom, "nl": nl, "fr": fr} for nom, (nl, fr) in CHAINES_PROXIMUS.items()],
         "telenet": [{"nom": nom, "numero": numero} for nom, numero in CHAINES_TELENET.items()],
-        "digiturk": list(CHAINES_DIGITURK.values()),
     }
     return {"sources": etat, "chaines": chaines, "matchs": matchs, "brut": brut}, erreurs, notes + n
 
@@ -450,8 +351,6 @@ def main():
     programme, erreurs, notes = construire({
         "proximus": lambda j: lire_proximus(telecharger(URL_PROXIMUS), j),
         "telenet": lambda j: lire_telenet(telecharger(URL_TELENET), j),
-        "digiturk": lambda j: lire_digiturk(
-            {nom: telecharger(URL_DIGITURK + page) for page, nom in LIGUES_DIGITURK.items()}, j),
     }, datetime.now(BRUXELLES), ancien_programme())
     ecrire(programme)
     print(f"{len(programme['matchs'])} matchs écrits dans {SORTIE.name}")
