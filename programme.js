@@ -2,12 +2,16 @@ window.PROGRAMME = {
  "sources": {
   "proximus": {
    "ok": true,
-   "lu_le": "2026-12-23T21:20+01:00"
+   "lu_le": "2026-12-23T21:28+01:00"
   },
   "telenet": {
    "ok": true,
-   "lu_le": "2026-12-23T21:20+01:00",
+   "lu_le": "2026-12-23T21:28+01:00",
    "jusqu_au": "2026-12-27"
+  },
+  "digiturk": {
+   "ok": true,
+   "lu_le": "2026-12-23T21:28+01:00"
   }
  },
  "chaines": {
@@ -116,9 +120,189 @@ window.PROGRAMME = {
     "nom": "Play Sports 7",
     "numero": 207
    }
+  ],
+  "digiturk": [
+   "beIN SPORTS INT",
+   "beIN SPORTS 2",
+   "beIN SPORTS 90+1",
+   "beIN SPORTS MAX 1",
+   "beIN SPORTS MAX 2",
+   "A Spor",
+   "TRT Spor",
+   "TRT Spor Yıldız",
+   "HT Spor",
+   "FB TV",
+   "ATV",
+   "A Haber",
+   "TRT 1"
   ]
  },
  "matchs": [
+  {
+   "date": "2026-12-23",
+   "heure": "11:00",
+   "competition": "Ziraat Türkiye Kupası",
+   "equipes": [
+    "Bandırmaspor",
+    "Gençlerbirliği"
+   ],
+   "intitule": "Bandırmaspor - Gençlerbirliği",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "A Spor"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "heure": "13:00",
+   "competition": "Ziraat Türkiye Kupası",
+   "equipes": [
+    "Sivasspor",
+    "Samsunspor"
+   ],
+   "intitule": "Sivasspor - Samsunspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "A Spor"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "heure": "14:00",
+   "competition": "Ziraat Türkiye Kupası",
+   "equipes": [
+    "Erzurumspor",
+    "Antalyaspor"
+   ],
+   "intitule": "Erzurumspor - Antalyaspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "A Haber"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "heure": "15:00",
+   "competition": "Ziraat Türkiye Kupası",
+   "equipes": [
+    "Fatih Karagümrük",
+    "Ç.Rizespor"
+   ],
+   "intitule": "Fatih Karagümrük - Ç.Rizespor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "A Spor"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "heure": "17:00",
+   "competition": "Ziraat Türkiye Kupası",
+   "equipes": [
+    "Alanyaspor",
+    "1461 Trabzon"
+   ],
+   "intitule": "Alanyaspor - 1461 Trabzon",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "A Spor"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "heure": "18:30",
+   "competition": "Ziraat Türkiye Kupası",
+   "equipes": [
+    "Galatasaray",
+    "Muşspor"
+   ],
+   "intitule": "Galatasaray - Muşspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "ATV"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "heure": "11:00",
+   "competition": "Ziraat Türkiye Kupası",
+   "equipes": [
+    "Gaziantep FK",
+    "Balıkesirspor"
+   ],
+   "intitule": "Gaziantep FK - Balıkesirspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "A Spor"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "heure": "13:00",
+   "competition": "Ziraat Türkiye Kupası",
+   "equipes": [
+    "Keçiörengücü",
+    "Kocaelispor"
+   ],
+   "intitule": "Keçiörengücü - Kocaelispor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "A Spor"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "heure": "15:00",
+   "competition": "Ziraat Türkiye Kupası",
+   "equipes": [
+    "Göztepe",
+    "Çorum FK"
+   ],
+   "intitule": "Göztepe - Çorum FK",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "A Haber"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "heure": "17:00",
+   "competition": "Ziraat Türkiye Kupası",
+   "equipes": [
+    "Trabzonspor",
+    "Sebat Gençlik"
+   ],
+   "intitule": "Trabzonspor - Sebat Gençlik",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "A Spor"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "heure": "18:30",
+   "competition": "Ziraat Türkiye Kupası",
+   "equipes": [
+    "Beşiktaş",
+    "Eskişehirspor"
+   ],
+   "intitule": "Beşiktaş - Eskişehirspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "A Haber"
+   ]
+  },
   {
    "date": "2026-12-26",
    "heure": "13:00",
@@ -739,6 +923,21 @@ window.PROGRAMME = {
   },
   {
    "date": "2027-01-08",
+   "heure": "18:00",
+   "competition": "Trendyol 1. Lig",
+   "equipes": [
+    "Bursaspor",
+    "Bodrumspor"
+   ],
+   "intitule": "Bursaspor - Bodrumspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "TRT Spor"
+   ]
+  },
+  {
+   "date": "2027-01-08",
    "heure": null,
    "competition": "FA Cup",
    "equipes": [
@@ -754,6 +953,81 @@ window.PROGRAMME = {
     }
    ],
    "telenet": []
+  },
+  {
+   "date": "2027-01-09",
+   "heure": "11:30",
+   "competition": "Trendyol 1. Lig",
+   "equipes": [
+    "Mardin 1969",
+    "Ümraniyespor"
+   ],
+   "intitule": "Mardin 1969 - Ümraniyespor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "TRT Spor"
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "heure": "14:00",
+   "competition": "Trendyol 1. Lig",
+   "equipes": [
+    "Keçiörengücü",
+    "Antalyaspor"
+   ],
+   "intitule": "Keçiörengücü - Antalyaspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "TRT Spor"
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "heure": "14:00",
+   "competition": "Trendyol 1. Lig",
+   "equipes": [
+    "İstanbulspor",
+    "Bandırmaspor"
+   ],
+   "intitule": "İstanbulspor - Bandırmaspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "TRT Spor"
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "heure": "17:00",
+   "competition": "Trendyol 1. Lig",
+   "equipes": [
+    "Manisa FK",
+    "Boluspor"
+   ],
+   "intitule": "Manisa FK - Boluspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "TRT Spor"
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "heure": "17:00",
+   "competition": "Trendyol 1. Lig",
+   "equipes": [
+    "Esenler Erokspor",
+    "Sivasspor"
+   ],
+   "intitule": "Esenler Erokspor - Sivasspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "TRT Spor"
+   ]
   },
   {
    "date": "2027-01-09",
@@ -901,6 +1175,51 @@ window.PROGRAMME = {
   },
   {
    "date": "2027-01-10",
+   "heure": "11:30",
+   "competition": "Trendyol 1. Lig",
+   "equipes": [
+    "Batman Petrol",
+    "Pendikspor"
+   ],
+   "intitule": "Batman Petrol - Pendikspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "TRT Spor"
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "heure": "14:00",
+   "competition": "Trendyol 1. Lig",
+   "equipes": [
+    "Fatih Karagümrük",
+    "Iğdir FK"
+   ],
+   "intitule": "Fatih Karagümrük - Iğdir FK",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "TRT Spor"
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "heure": "14:00",
+   "competition": "Trendyol 1. Lig",
+   "equipes": [
+    "Kayserispor",
+    "Vanspor"
+   ],
+   "intitule": "Kayserispor - Vanspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "TRT Spor"
+   ]
+  },
+  {
+   "date": "2027-01-10",
    "heure": null,
    "competition": "FA Cup",
    "equipes": [
@@ -970,6 +1289,21 @@ window.PROGRAMME = {
     }
    ],
    "telenet": []
+  },
+  {
+   "date": "2027-01-11",
+   "heure": "18:00",
+   "competition": "Trendyol 1. Lig",
+   "equipes": [
+    "Muğlaspor",
+    "Sarıyer"
+   ],
+   "intitule": "Muğlaspor - Sarıyer",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "TRT Spor"
+   ]
   },
   {
    "date": "2027-01-11",
@@ -1045,6 +1379,21 @@ window.PROGRAMME = {
   },
   {
    "date": "2027-01-15",
+   "heure": "18:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Gaziantep FK",
+    "Galatasaray"
+   ],
+   "intitule": "Gaziantep FK - Galatasaray",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-15",
    "heure": null,
    "competition": "Jupiler Pro League",
    "equipes": [
@@ -1078,6 +1427,51 @@ window.PROGRAMME = {
     }
    ],
    "telenet": []
+  },
+  {
+   "date": "2027-01-16",
+   "heure": "11:30",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Ç.Rizespor",
+    "Gençlerbirliği"
+   ],
+   "intitule": "Ç.Rizespor - Gençlerbirliği",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "heure": "14:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Çorum FK",
+    "Konyaspor"
+   ],
+   "intitule": "Çorum FK - Konyaspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "heure": "17:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Fenerbahçe",
+    "Amedspor"
+   ],
+   "intitule": "Fenerbahçe - Amedspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
   },
   {
    "date": "2027-01-16",
@@ -1171,6 +1565,66 @@ window.PROGRAMME = {
   },
   {
    "date": "2027-01-17",
+   "heure": "11:30",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Kocaelispor",
+    "Kasımpaşa"
+   ],
+   "intitule": "Kocaelispor - Kasımpaşa",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "heure": "14:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Alanyaspor",
+    "İstanbul Başakşehir"
+   ],
+   "intitule": "Alanyaspor - İstanbul Başakşehir",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS 2"
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "heure": "14:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Erzurumspor",
+    "Trabzonspor"
+   ],
+   "intitule": "Erzurumspor - Trabzonspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "heure": "17:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Göztepe",
+    "Beşiktaş"
+   ],
+   "intitule": "Göztepe - Beşiktaş",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-17",
    "heure": null,
    "competition": "Jupiler Pro League",
    "equipes": [
@@ -1240,6 +1694,21 @@ window.PROGRAMME = {
     }
    ],
    "telenet": []
+  },
+  {
+   "date": "2027-01-18",
+   "heure": "18:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Eyüpspor",
+    "Samsunspor"
+   ],
+   "intitule": "Eyüpspor - Samsunspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
   },
   {
    "date": "2027-01-19",
@@ -1596,6 +2065,141 @@ window.PROGRAMME = {
    "telenet": []
   },
   {
+   "date": "2027-01-22",
+   "heure": "18:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Trabzonspor",
+    "Kasımpaşa"
+   ],
+   "intitule": "Trabzonspor - Kasımpaşa",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "heure": "11:30",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Kocaelispor",
+    "İstanbul Başakşehir"
+   ],
+   "intitule": "Kocaelispor - İstanbul Başakşehir",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "heure": "14:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Çorum FK",
+    "Galatasaray"
+   ],
+   "intitule": "Çorum FK - Galatasaray",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "heure": "17:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Fenerbahçe",
+    "Gençlerbirliği"
+   ],
+   "intitule": "Fenerbahçe - Gençlerbirliği",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "heure": "11:30",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Erzurumspor",
+    "Amedspor"
+   ],
+   "intitule": "Erzurumspor - Amedspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "heure": "14:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Alanyaspor",
+    "Gaziantep FK"
+   ],
+   "intitule": "Alanyaspor - Gaziantep FK",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS 2"
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "heure": "14:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Ç.Rizespor",
+    "Konyaspor"
+   ],
+   "intitule": "Ç.Rizespor - Konyaspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "heure": "17:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Eyüpspor",
+    "Beşiktaş"
+   ],
+   "intitule": "Eyüpspor - Beşiktaş",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-25",
+   "heure": "18:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Göztepe",
+    "Samsunspor"
+   ],
+   "intitule": "Göztepe - Samsunspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
    "date": "2027-01-27",
    "heure": null,
    "competition": "UEFA Champions League",
@@ -1759,6 +2363,141 @@ window.PROGRAMME = {
     }
    ],
    "telenet": []
+  },
+  {
+   "date": "2027-01-29",
+   "heure": "18:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Amedspor",
+    "Kocaelispor"
+   ],
+   "intitule": "Amedspor - Kocaelispor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "heure": "11:30",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Kasımpaşa",
+    "Çorum FK"
+   ],
+   "intitule": "Kasımpaşa - Çorum FK",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "heure": "14:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Gençlerbirliği",
+    "Göztepe"
+   ],
+   "intitule": "Gençlerbirliği - Göztepe",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "heure": "17:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "İstanbul Başakşehir",
+    "Trabzonspor"
+   ],
+   "intitule": "İstanbul Başakşehir - Trabzonspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "heure": "11:30",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Gaziantep FK",
+    "Eyüpspor"
+   ],
+   "intitule": "Gaziantep FK - Eyüpspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "heure": "14:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Samsunspor",
+    "Ç.Rizespor"
+   ],
+   "intitule": "Samsunspor - Ç.Rizespor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS 2"
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "heure": "14:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Konyaspor",
+    "Fenerbahçe"
+   ],
+   "intitule": "Konyaspor - Fenerbahçe",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "heure": "17:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Galatasaray",
+    "Erzurumspor"
+   ],
+   "intitule": "Galatasaray - Erzurumspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
+  },
+  {
+   "date": "2027-02-01",
+   "heure": "18:00",
+   "competition": "Trendyol Süper Lig",
+   "equipes": [
+    "Beşiktaş",
+    "Alanyaspor"
+   ],
+   "intitule": "Beşiktaş - Alanyaspor",
+   "proximus": [],
+   "telenet": [],
+   "digiturk": [
+    "beIN SPORTS INT"
+   ]
   },
   {
    "date": "2027-02-03",
@@ -3084,6 +3823,632 @@ window.PROGRAMME = {
     "intitule": "Crystal Palace - Arsenal",
     "chaines": [
      "Play Sports 1"
+    ]
+   }
+  ],
+  "digiturk": [
+   {
+    "date": "2027-01-15",
+    "heure": "18:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Gaziantep FK",
+     "Galatasaray"
+    ],
+    "intitule": "Gaziantep FK - Galatasaray",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-16",
+    "heure": "11:30",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Ç.Rizespor",
+     "Gençlerbirliği"
+    ],
+    "intitule": "Ç.Rizespor - Gençlerbirliği",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-16",
+    "heure": "14:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Çorum FK",
+     "Konyaspor"
+    ],
+    "intitule": "Çorum FK - Konyaspor",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-16",
+    "heure": "17:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Fenerbahçe",
+     "Amedspor"
+    ],
+    "intitule": "Fenerbahçe - Amedspor",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-17",
+    "heure": "11:30",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Kocaelispor",
+     "Kasımpaşa"
+    ],
+    "intitule": "Kocaelispor - Kasımpaşa",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-17",
+    "heure": "14:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Alanyaspor",
+     "İstanbul Başakşehir"
+    ],
+    "intitule": "Alanyaspor - İstanbul Başakşehir",
+    "chaines": [
+     "beIN SPORTS 2"
+    ]
+   },
+   {
+    "date": "2027-01-17",
+    "heure": "14:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Erzurumspor",
+     "Trabzonspor"
+    ],
+    "intitule": "Erzurumspor - Trabzonspor",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-17",
+    "heure": "17:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Göztepe",
+     "Beşiktaş"
+    ],
+    "intitule": "Göztepe - Beşiktaş",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-18",
+    "heure": "18:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Eyüpspor",
+     "Samsunspor"
+    ],
+    "intitule": "Eyüpspor - Samsunspor",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-22",
+    "heure": "18:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Trabzonspor",
+     "Kasımpaşa"
+    ],
+    "intitule": "Trabzonspor - Kasımpaşa",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-23",
+    "heure": "11:30",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Kocaelispor",
+     "İstanbul Başakşehir"
+    ],
+    "intitule": "Kocaelispor - İstanbul Başakşehir",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-23",
+    "heure": "14:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Çorum FK",
+     "Galatasaray"
+    ],
+    "intitule": "Çorum FK - Galatasaray",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-23",
+    "heure": "17:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Fenerbahçe",
+     "Gençlerbirliği"
+    ],
+    "intitule": "Fenerbahçe - Gençlerbirliği",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-24",
+    "heure": "11:30",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Erzurumspor",
+     "Amedspor"
+    ],
+    "intitule": "Erzurumspor - Amedspor",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-24",
+    "heure": "14:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Alanyaspor",
+     "Gaziantep FK"
+    ],
+    "intitule": "Alanyaspor - Gaziantep FK",
+    "chaines": [
+     "beIN SPORTS 2"
+    ]
+   },
+   {
+    "date": "2027-01-24",
+    "heure": "14:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Ç.Rizespor",
+     "Konyaspor"
+    ],
+    "intitule": "Ç.Rizespor - Konyaspor",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-24",
+    "heure": "17:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Eyüpspor",
+     "Beşiktaş"
+    ],
+    "intitule": "Eyüpspor - Beşiktaş",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-25",
+    "heure": "18:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Göztepe",
+     "Samsunspor"
+    ],
+    "intitule": "Göztepe - Samsunspor",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-29",
+    "heure": "18:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Amedspor",
+     "Kocaelispor"
+    ],
+    "intitule": "Amedspor - Kocaelispor",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-30",
+    "heure": "11:30",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Kasımpaşa",
+     "Çorum FK"
+    ],
+    "intitule": "Kasımpaşa - Çorum FK",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-30",
+    "heure": "14:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Gençlerbirliği",
+     "Göztepe"
+    ],
+    "intitule": "Gençlerbirliği - Göztepe",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-30",
+    "heure": "17:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "İstanbul Başakşehir",
+     "Trabzonspor"
+    ],
+    "intitule": "İstanbul Başakşehir - Trabzonspor",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-31",
+    "heure": "11:30",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Gaziantep FK",
+     "Eyüpspor"
+    ],
+    "intitule": "Gaziantep FK - Eyüpspor",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-31",
+    "heure": "14:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Samsunspor",
+     "Ç.Rizespor"
+    ],
+    "intitule": "Samsunspor - Ç.Rizespor",
+    "chaines": [
+     "beIN SPORTS 2"
+    ]
+   },
+   {
+    "date": "2027-01-31",
+    "heure": "14:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Konyaspor",
+     "Fenerbahçe"
+    ],
+    "intitule": "Konyaspor - Fenerbahçe",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-31",
+    "heure": "17:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Galatasaray",
+     "Erzurumspor"
+    ],
+    "intitule": "Galatasaray - Erzurumspor",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-02-01",
+    "heure": "18:00",
+    "competition": "Trendyol Süper Lig",
+    "equipes": [
+     "Beşiktaş",
+     "Alanyaspor"
+    ],
+    "intitule": "Beşiktaş - Alanyaspor",
+    "chaines": [
+     "beIN SPORTS INT"
+    ]
+   },
+   {
+    "date": "2027-01-08",
+    "heure": "18:00",
+    "competition": "Trendyol 1. Lig",
+    "equipes": [
+     "Bursaspor",
+     "Bodrumspor"
+    ],
+    "intitule": "Bursaspor - Bodrumspor",
+    "chaines": [
+     "TRT Spor"
+    ]
+   },
+   {
+    "date": "2027-01-09",
+    "heure": "11:30",
+    "competition": "Trendyol 1. Lig",
+    "equipes": [
+     "Mardin 1969",
+     "Ümraniyespor"
+    ],
+    "intitule": "Mardin 1969 - Ümraniyespor",
+    "chaines": [
+     "TRT Spor"
+    ]
+   },
+   {
+    "date": "2027-01-09",
+    "heure": "14:00",
+    "competition": "Trendyol 1. Lig",
+    "equipes": [
+     "Keçiörengücü",
+     "Antalyaspor"
+    ],
+    "intitule": "Keçiörengücü - Antalyaspor",
+    "chaines": [
+     "TRT Spor"
+    ]
+   },
+   {
+    "date": "2027-01-09",
+    "heure": "14:00",
+    "competition": "Trendyol 1. Lig",
+    "equipes": [
+     "İstanbulspor",
+     "Bandırmaspor"
+    ],
+    "intitule": "İstanbulspor - Bandırmaspor",
+    "chaines": [
+     "TRT Spor"
+    ]
+   },
+   {
+    "date": "2027-01-09",
+    "heure": "17:00",
+    "competition": "Trendyol 1. Lig",
+    "equipes": [
+     "Manisa FK",
+     "Boluspor"
+    ],
+    "intitule": "Manisa FK - Boluspor",
+    "chaines": [
+     "TRT Spor"
+    ]
+   },
+   {
+    "date": "2027-01-09",
+    "heure": "17:00",
+    "competition": "Trendyol 1. Lig",
+    "equipes": [
+     "Esenler Erokspor",
+     "Sivasspor"
+    ],
+    "intitule": "Esenler Erokspor - Sivasspor",
+    "chaines": [
+     "TRT Spor"
+    ]
+   },
+   {
+    "date": "2027-01-10",
+    "heure": "11:30",
+    "competition": "Trendyol 1. Lig",
+    "equipes": [
+     "Batman Petrol",
+     "Pendikspor"
+    ],
+    "intitule": "Batman Petrol - Pendikspor",
+    "chaines": [
+     "TRT Spor"
+    ]
+   },
+   {
+    "date": "2027-01-10",
+    "heure": "14:00",
+    "competition": "Trendyol 1. Lig",
+    "equipes": [
+     "Fatih Karagümrük",
+     "Iğdir FK"
+    ],
+    "intitule": "Fatih Karagümrük - Iğdir FK",
+    "chaines": [
+     "TRT Spor"
+    ]
+   },
+   {
+    "date": "2027-01-10",
+    "heure": "14:00",
+    "competition": "Trendyol 1. Lig",
+    "equipes": [
+     "Kayserispor",
+     "Vanspor"
+    ],
+    "intitule": "Kayserispor - Vanspor",
+    "chaines": [
+     "TRT Spor"
+    ]
+   },
+   {
+    "date": "2027-01-11",
+    "heure": "18:00",
+    "competition": "Trendyol 1. Lig",
+    "equipes": [
+     "Muğlaspor",
+     "Sarıyer"
+    ],
+    "intitule": "Muğlaspor - Sarıyer",
+    "chaines": [
+     "TRT Spor"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "heure": "11:00",
+    "competition": "Ziraat Türkiye Kupası",
+    "equipes": [
+     "Bandırmaspor",
+     "Gençlerbirliği"
+    ],
+    "intitule": "Bandırmaspor - Gençlerbirliği",
+    "chaines": [
+     "A Spor"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "heure": "13:00",
+    "competition": "Ziraat Türkiye Kupası",
+    "equipes": [
+     "Sivasspor",
+     "Samsunspor"
+    ],
+    "intitule": "Sivasspor - Samsunspor",
+    "chaines": [
+     "A Spor"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "heure": "14:00",
+    "competition": "Ziraat Türkiye Kupası",
+    "equipes": [
+     "Erzurumspor",
+     "Antalyaspor"
+    ],
+    "intitule": "Erzurumspor - Antalyaspor",
+    "chaines": [
+     "A Haber"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "heure": "15:00",
+    "competition": "Ziraat Türkiye Kupası",
+    "equipes": [
+     "Fatih Karagümrük",
+     "Ç.Rizespor"
+    ],
+    "intitule": "Fatih Karagümrük - Ç.Rizespor",
+    "chaines": [
+     "A Spor"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "heure": "17:00",
+    "competition": "Ziraat Türkiye Kupası",
+    "equipes": [
+     "Alanyaspor",
+     "1461 Trabzon"
+    ],
+    "intitule": "Alanyaspor - 1461 Trabzon",
+    "chaines": [
+     "A Spor"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "heure": "18:30",
+    "competition": "Ziraat Türkiye Kupası",
+    "equipes": [
+     "Galatasaray",
+     "Muşspor"
+    ],
+    "intitule": "Galatasaray - Muşspor",
+    "chaines": [
+     "ATV"
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "heure": "11:00",
+    "competition": "Ziraat Türkiye Kupası",
+    "equipes": [
+     "Gaziantep FK",
+     "Balıkesirspor"
+    ],
+    "intitule": "Gaziantep FK - Balıkesirspor",
+    "chaines": [
+     "A Spor"
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "heure": "13:00",
+    "competition": "Ziraat Türkiye Kupası",
+    "equipes": [
+     "Keçiörengücü",
+     "Kocaelispor"
+    ],
+    "intitule": "Keçiörengücü - Kocaelispor",
+    "chaines": [
+     "A Spor"
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "heure": "15:00",
+    "competition": "Ziraat Türkiye Kupası",
+    "equipes": [
+     "Göztepe",
+     "Çorum FK"
+    ],
+    "intitule": "Göztepe - Çorum FK",
+    "chaines": [
+     "A Haber"
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "heure": "17:00",
+    "competition": "Ziraat Türkiye Kupası",
+    "equipes": [
+     "Trabzonspor",
+     "Sebat Gençlik"
+    ],
+    "intitule": "Trabzonspor - Sebat Gençlik",
+    "chaines": [
+     "A Spor"
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "heure": "18:30",
+    "competition": "Ziraat Türkiye Kupası",
+    "equipes": [
+     "Beşiktaş",
+     "Eskişehirspor"
+    ],
+    "intitule": "Beşiktaş - Eskişehirspor",
+    "chaines": [
+     "A Haber"
     ]
    }
   ]
