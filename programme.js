@@ -2,11 +2,11 @@ window.PROGRAMME = {
  "sources": {
   "proximus": {
    "ok": true,
-   "lu_le": "2026-12-23T21:47+01:00"
+   "lu_le": "2026-12-24T09:48+01:00"
   },
   "telenet": {
    "ok": true,
-   "lu_le": "2026-12-23T21:47+01:00",
+   "lu_le": "2026-12-24T09:48+01:00",
    "jusqu_au": "2026-12-27"
   }
  },
