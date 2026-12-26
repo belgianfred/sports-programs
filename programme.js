@@ -2,11 +2,11 @@ window.PROGRAMME = {
  "sources": {
   "proximus": {
    "ok": true,
-   "lu_le": "2026-12-25T21:33+01:00"
+   "lu_le": "2026-12-26T10:55+01:00"
   },
   "telenet": {
    "ok": true,
-   "lu_le": "2026-12-25T21:33+01:00",
+   "lu_le": "2026-12-26T10:55+01:00",
    "jusqu_au": "2026-12-27"
   }
  },
@@ -1003,42 +1003,6 @@ window.PROGRAMME = {
      "nom": "DAZN 2",
      "nl": 122,
      "fr": 372
-    }
-   ],
-   "telenet": []
-  },
-  {
-   "date": "2027-01-12",
-   "heure": null,
-   "competition": "Coppa Italia",
-   "equipes": [
-    "AS Roma",
-    "Hellas Verona"
-   ],
-   "intitule": "AS Roma - Hellas Verona",
-   "proximus": [
-    {
-     "nom": "DAZN 1",
-     "nl": 121,
-     "fr": 371
-    }
-   ],
-   "telenet": []
-  },
-  {
-   "date": "2027-01-13",
-   "heure": null,
-   "competition": "Coppa Italia",
-   "equipes": [
-    "AC Milan",
-    "AC Monza"
-   ],
-   "intitule": "AC Milan - AC Monza",
-   "proximus": [
-    {
-     "nom": "DAZN 1",
-     "nl": 121,
-     "fr": 371
     }
    ],
    "telenet": []
@@ -2302,32 +2266,6 @@ window.PROGRAMME = {
     "intitule": "Udinese Calcio - SSC Napoli",
     "chaines": [
      "DAZN 2"
-    ]
-   },
-   {
-    "date": "2027-01-12",
-    "heure": null,
-    "competition": "Coppa Italia",
-    "equipes": [
-     "AS Roma",
-     "Hellas Verona"
-    ],
-    "intitule": "AS Roma - Hellas Verona",
-    "chaines": [
-     "DAZN 1"
-    ]
-   },
-   {
-    "date": "2027-01-13",
-    "heure": null,
-    "competition": "Coppa Italia",
-    "equipes": [
-     "AC Milan",
-     "AC Monza"
-    ],
-    "intitule": "AC Milan - AC Monza",
-    "chaines": [
-     "DAZN 1"
     ]
    },
    {
