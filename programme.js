@@ -2,12 +2,12 @@ window.PROGRAMME = {
  "sources": {
   "proximus": {
    "ok": true,
-   "lu_le": "2026-12-27T20:44+01:00"
+   "lu_le": "2026-12-28T12:26+01:00"
   },
   "telenet": {
    "ok": true,
-   "lu_le": "2026-12-27T20:44+01:00",
-   "jusqu_au": "2026-12-27"
+   "lu_le": "2026-12-28T12:26+01:00",
+   "jusqu_au": "2027-01-03"
   }
  },
  "chaines": {
@@ -120,32 +120,31 @@ window.PROGRAMME = {
  },
  "matchs": [
   {
-   "date": "2026-12-27",
-   "heure": "13:05",
-   "competition": "Jupiler Pro League",
-   "equipes": [
-    "RSC Anderlecht",
-    "STVV"
-   ],
-   "intitule": "RSC Anderlecht - STVV",
-   "proximus": [
-    {
-     "nom": "DAZN Pro League 1",
-     "nl": 111,
-     "fr": 361
-    }
-   ],
-   "telenet": []
-  },
-  {
-   "date": "2026-12-27",
-   "heure": "14:55",
+   "date": "2026-12-29",
+   "heure": "20:25",
    "competition": "Premier League",
    "equipes": [
-    "Coventry",
-    "Chelsea"
+    "Tottenham",
+    "Brighton"
    ],
-   "intitule": "Coventry - Chelsea",
+   "intitule": "Tottenham - Brighton",
+   "proximus": [],
+   "telenet": [
+    {
+     "nom": "Play Sports 2",
+     "numero": 201
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "heure": "21:10",
+   "competition": "Premier League",
+   "equipes": [
+    "Everton",
+    "Man. City"
+   ],
+   "intitule": "Everton - Man. City",
    "proximus": [],
    "telenet": [
     {
@@ -155,32 +154,31 @@ window.PROGRAMME = {
    ]
   },
   {
-   "date": "2026-12-27",
-   "heure": "15:55",
-   "competition": "Jupiler Pro League",
+   "date": "2026-12-30",
+   "heure": "20:25",
+   "competition": "Premier League",
    "equipes": [
-    "KRC Genk",
-    "Lommel SK"
+    "Fulham",
+    "Arsenal"
    ],
-   "intitule": "KRC Genk - Lommel SK",
-   "proximus": [
+   "intitule": "Fulham - Arsenal",
+   "proximus": [],
+   "telenet": [
     {
-     "nom": "DAZN Pro League 1",
-     "nl": 111,
-     "fr": 361
+     "nom": "Play Sports 3",
+     "numero": 202
     }
-   ],
-   "telenet": []
+   ]
   },
   {
-   "date": "2026-12-27",
-   "heure": "17:25",
+   "date": "2026-12-30",
+   "heure": "20:25",
    "competition": "Premier League",
    "equipes": [
     "Man. United",
-    "Not. Forest"
+    "Sunderland"
    ],
-   "intitule": "Man. United - Not. Forest",
+   "intitule": "Man. United - Sunderland",
    "proximus": [],
    "telenet": [
     {
@@ -190,50 +188,48 @@ window.PROGRAMME = {
    ]
   },
   {
-   "date": "2026-12-27",
-   "heure": "18:05",
-   "competition": "Jupiler Pro League",
-   "equipes": [
-    "KAA Gent",
-    "Royal Antwerp FC"
-   ],
-   "intitule": "KAA Gent - Royal Antwerp FC",
-   "proximus": [
-    {
-     "nom": "DAZN Pro League 1",
-     "nl": 111,
-     "fr": 361
-    }
-   ],
-   "telenet": []
-  },
-  {
-   "date": "2026-12-27",
-   "heure": "18:50",
-   "competition": "Jupiler Pro League",
-   "equipes": [
-    "KV Mechelen",
-    "SV Zulte Waregem"
-   ],
-   "intitule": "KV Mechelen - SV Zulte Waregem",
-   "proximus": [
-    {
-     "nom": "DAZN Pro League 2",
-     "nl": 112,
-     "fr": 362
-    }
-   ],
-   "telenet": []
-  },
-  {
-   "date": "2026-12-27",
-   "heure": "19:55",
+   "date": "2026-12-30",
+   "heure": "21:10",
    "competition": "Premier League",
    "equipes": [
-    "Crystal Palace",
-    "Arsenal"
+    "Aston Villa",
+    "Liverpool"
    ],
-   "intitule": "Crystal Palace - Arsenal",
+   "intitule": "Aston Villa - Liverpool",
+   "proximus": [],
+   "telenet": [
+    {
+     "nom": "Play Sports 2",
+     "numero": 201
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "heure": "21:10",
+   "competition": "Premier League",
+   "equipes": [
+    "Ipswich",
+    "Chelsea"
+   ],
+   "intitule": "Ipswich - Chelsea",
+   "proximus": [],
+   "telenet": [
+    {
+     "nom": "Play Sports 4",
+     "numero": 203
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "heure": "20:55",
+   "competition": "Premier League",
+   "equipes": [
+    "Leeds",
+    "Everton"
+   ],
+   "intitule": "Leeds - Everton",
    "proximus": [],
    "telenet": [
     {
@@ -244,7 +240,24 @@ window.PROGRAMME = {
   },
   {
    "date": "2027-01-02",
-   "heure": null,
+   "heure": "13:25",
+   "competition": "Premier League",
+   "equipes": [
+    "Brighton",
+    "Man. United"
+   ],
+   "intitule": "Brighton - Man. United",
+   "proximus": [],
+   "telenet": [
+    {
+     "nom": "Play Sports 1",
+     "numero": 200
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "heure": "13:45",
    "competition": "La Liga",
    "equipes": [
     "Rayo Vallecano",
@@ -262,25 +275,41 @@ window.PROGRAMME = {
   },
   {
    "date": "2027-01-02",
-   "heure": null,
-   "competition": "La Liga",
+   "heure": "15:55",
+   "competition": "Premier League",
    "equipes": [
-    "RCD Espanyol",
-    "FC Barcelone"
+    "Arsenal",
+    "Ipswich"
    ],
-   "intitule": "RCD Espanyol - FC Barcelone",
-   "proximus": [
+   "intitule": "Arsenal - Ipswich",
+   "proximus": [],
+   "telenet": [
     {
-     "nom": "DAZN 1",
-     "nl": 121,
-     "fr": 371
+     "nom": "Play Sports 1",
+     "numero": 200
     }
-   ],
-   "telenet": []
+   ]
   },
   {
    "date": "2027-01-02",
-   "heure": null,
+   "heure": "15:55",
+   "competition": "Premier League",
+   "equipes": [
+    "Liverpool",
+    "Coventry"
+   ],
+   "intitule": "Liverpool - Coventry",
+   "proximus": [],
+   "telenet": [
+    {
+     "nom": "Play Sports 2",
+     "numero": 201
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "heure": "17:55",
    "competition": "Serie A",
    "equipes": [
     "AS Roma",
@@ -298,7 +327,24 @@ window.PROGRAMME = {
   },
   {
    "date": "2027-01-02",
-   "heure": null,
+   "heure": "18:25",
+   "competition": "Premier League",
+   "equipes": [
+    "Bournemouth",
+    "Aston Villa"
+   ],
+   "intitule": "Bournemouth - Aston Villa",
+   "proximus": [],
+   "telenet": [
+    {
+     "nom": "Play Sports 1",
+     "numero": 200
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "heure": "20:40",
    "competition": "Serie A",
    "equipes": [
     "AC Monza",
@@ -310,6 +356,24 @@ window.PROGRAMME = {
      "nom": "DAZN 2",
      "nl": 122,
      "fr": 372
+    }
+   ],
+   "telenet": []
+  },
+  {
+   "date": "2027-01-02",
+   "heure": "20:45",
+   "competition": "La Liga",
+   "equipes": [
+    "RCD Espanyol",
+    "FC Barcelone"
+   ],
+   "intitule": "RCD Espanyol - FC Barcelone",
+   "proximus": [
+    {
+     "nom": "DAZN 1",
+     "nl": 121,
+     "fr": 371
     }
    ],
    "telenet": []
@@ -334,25 +398,7 @@ window.PROGRAMME = {
   },
   {
    "date": "2027-01-03",
-   "heure": null,
-   "competition": "La Liga",
-   "equipes": [
-    "Real Madrid",
-    "Getafe CF"
-   ],
-   "intitule": "Real Madrid - Getafe CF",
-   "proximus": [
-    {
-     "nom": "DAZN 1",
-     "nl": 121,
-     "fr": 371
-    }
-   ],
-   "telenet": []
-  },
-  {
-   "date": "2027-01-03",
-   "heure": null,
+   "heure": "12:25",
    "competition": "Serie A",
    "equipes": [
     "Inter",
@@ -370,7 +416,59 @@ window.PROGRAMME = {
   },
   {
    "date": "2027-01-03",
-   "heure": null,
+   "heure": "14:55",
+   "competition": "Premier League",
+   "equipes": [
+    "Chelsea",
+    "Newcastle"
+   ],
+   "intitule": "Chelsea - Newcastle",
+   "proximus": [],
+   "telenet": [
+    {
+     "nom": "Play Sports 1",
+     "numero": 200
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "heure": "16:00",
+   "competition": "La Liga",
+   "equipes": [
+    "Real Madrid",
+    "Getafe CF"
+   ],
+   "intitule": "Real Madrid - Getafe CF",
+   "proximus": [
+    {
+     "nom": "DAZN 1",
+     "nl": 121,
+     "fr": 371
+    }
+   ],
+   "telenet": []
+  },
+  {
+   "date": "2027-01-03",
+   "heure": "17:25",
+   "competition": "Premier League",
+   "equipes": [
+    "Man. City",
+    "Tottenham"
+   ],
+   "intitule": "Man. City - Tottenham",
+   "proximus": [],
+   "telenet": [
+    {
+     "nom": "Play Sports 1",
+     "numero": 200
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "heure": "17:55",
    "competition": "Serie A",
    "equipes": [
     "Parma Calcio",
@@ -388,25 +486,7 @@ window.PROGRAMME = {
   },
   {
    "date": "2027-01-03",
-   "heure": null,
-   "competition": "Serie A",
-   "equipes": [
-    "FC Bologna",
-    "Juventus FC"
-   ],
-   "intitule": "FC Bologna - Juventus FC",
-   "proximus": [
-    {
-     "nom": "DAZN 2",
-     "nl": 122,
-     "fr": 372
-    }
-   ],
-   "telenet": []
-  },
-  {
-   "date": "2027-01-03",
-   "heure": null,
+   "heure": "20:30",
    "competition": "Ligue 1",
    "equipes": [
     "RC Lens",
@@ -418,6 +498,24 @@ window.PROGRAMME = {
      "nom": "DAZN 1",
      "nl": 121,
      "fr": 371
+    }
+   ],
+   "telenet": []
+  },
+  {
+   "date": "2027-01-03",
+   "heure": "20:40",
+   "competition": "Serie A",
+   "equipes": [
+    "FC Bologna",
+    "Juventus FC"
+   ],
+   "intitule": "FC Bologna - Juventus FC",
+   "proximus": [
+    {
+     "nom": "DAZN 2",
+     "nl": 122,
+     "fr": 372
     }
    ],
    "telenet": []
@@ -1539,58 +1637,6 @@ window.PROGRAMME = {
  "brut": {
   "proximus": [
    {
-    "date": "2026-12-27",
-    "heure": null,
-    "competition": "Jupiler Pro League",
-    "equipes": [
-     "RSC Anderlecht",
-     "STVV"
-    ],
-    "intitule": "RSC Anderlecht - STVV",
-    "chaines": [
-     "DAZN Pro League 1"
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "heure": null,
-    "competition": "Jupiler Pro League",
-    "equipes": [
-     "KRC Genk",
-     "Lommel SK"
-    ],
-    "intitule": "KRC Genk - Lommel SK",
-    "chaines": [
-     "DAZN Pro League 1"
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "heure": null,
-    "competition": "Jupiler Pro League",
-    "equipes": [
-     "KAA Gent",
-     "Royal Antwerp FC"
-    ],
-    "intitule": "KAA Gent - Royal Antwerp FC",
-    "chaines": [
-     "DAZN Pro League 1"
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "heure": null,
-    "competition": "Jupiler Pro League",
-    "equipes": [
-     "KV Mechelen",
-     "SV Zulte Waregem"
-    ],
-    "intitule": "KV Mechelen - SV Zulte Waregem",
-    "chaines": [
-     "DAZN Pro League 2"
-    ]
-   },
-   {
     "date": "2027-01-02",
     "heure": null,
     "competition": "La Liga",
@@ -2516,94 +2562,315 @@ window.PROGRAMME = {
   ],
   "telenet": [
    {
-    "date": "2026-12-27",
-    "heure": "13:05",
-    "competition": "Jupiler Pro League",
-    "equipes": [
-     "Anderlecht",
-     "STVV"
-    ],
-    "intitule": "Anderlecht - STVV",
-    "chaines": [
-     "DAZN Pro League 1"
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "heure": "15:55",
-    "competition": "Jupiler Pro League",
-    "equipes": [
-     "Racing Genk",
-     "Lommel"
-    ],
-    "intitule": "Racing Genk - Lommel",
-    "chaines": [
-     "DAZN Pro League 1"
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "heure": "18:05",
-    "competition": "Jupiler Pro League",
-    "equipes": [
-     "KAA Gent",
-     "Antwerp"
-    ],
-    "intitule": "KAA Gent - Antwerp",
-    "chaines": [
-     "DAZN Pro League 1"
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "heure": "18:50",
-    "competition": "Jupiler Pro League",
-    "equipes": [
-     "KV Mechelen",
-     "Zulte Waregem"
-    ],
-    "intitule": "KV Mechelen - Zulte Waregem",
-    "chaines": [
-     "DAZN Pro League 2"
-    ]
-   },
-   {
-    "date": "2026-12-27",
-    "heure": "14:55",
+    "date": "2026-12-29",
+    "heure": "20:25",
     "competition": "Premier League",
     "equipes": [
-     "Coventry",
-     "Chelsea"
+     "Tottenham",
+     "Brighton"
     ],
-    "intitule": "Coventry - Chelsea",
+    "intitule": "Tottenham - Brighton",
+    "chaines": [
+     "Play Sports 2"
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "heure": "21:10",
+    "competition": "Premier League",
+    "equipes": [
+     "Everton",
+     "Man. City"
+    ],
+    "intitule": "Everton - Man. City",
     "chaines": [
      "Play Sports 1"
     ]
    },
    {
-    "date": "2026-12-27",
-    "heure": "17:25",
+    "date": "2026-12-30",
+    "heure": "20:25",
+    "competition": "Premier League",
+    "equipes": [
+     "Fulham",
+     "Arsenal"
+    ],
+    "intitule": "Fulham - Arsenal",
+    "chaines": [
+     "Play Sports 3"
+    ]
+   },
+   {
+    "date": "2026-12-30",
+    "heure": "20:25",
     "competition": "Premier League",
     "equipes": [
      "Man. United",
-     "Not. Forest"
+     "Sunderland"
     ],
-    "intitule": "Man. United - Not. Forest",
+    "intitule": "Man. United - Sunderland",
     "chaines": [
      "Play Sports 1"
     ]
    },
    {
-    "date": "2026-12-27",
-    "heure": "19:55",
+    "date": "2026-12-30",
+    "heure": "21:10",
     "competition": "Premier League",
     "equipes": [
-     "Crystal Palace",
-     "Arsenal"
+     "Aston Villa",
+     "Liverpool"
     ],
-    "intitule": "Crystal Palace - Arsenal",
+    "intitule": "Aston Villa - Liverpool",
+    "chaines": [
+     "Play Sports 2"
+    ]
+   },
+   {
+    "date": "2026-12-30",
+    "heure": "21:10",
+    "competition": "Premier League",
+    "equipes": [
+     "Ipswich",
+     "Chelsea"
+    ],
+    "intitule": "Ipswich - Chelsea",
+    "chaines": [
+     "Play Sports 4"
+    ]
+   },
+   {
+    "date": "2027-01-01",
+    "heure": "20:55",
+    "competition": "Premier League",
+    "equipes": [
+     "Leeds",
+     "Everton"
+    ],
+    "intitule": "Leeds - Everton",
     "chaines": [
      "Play Sports 1"
+    ]
+   },
+   {
+    "date": "2027-01-02",
+    "heure": "13:25",
+    "competition": "Premier League",
+    "equipes": [
+     "Brighton",
+     "Man. United"
+    ],
+    "intitule": "Brighton - Man. United",
+    "chaines": [
+     "Play Sports 1"
+    ]
+   },
+   {
+    "date": "2027-01-02",
+    "heure": "15:55",
+    "competition": "Premier League",
+    "equipes": [
+     "Arsenal",
+     "Ipswich"
+    ],
+    "intitule": "Arsenal - Ipswich",
+    "chaines": [
+     "Play Sports 1"
+    ]
+   },
+   {
+    "date": "2027-01-02",
+    "heure": "15:55",
+    "competition": "Premier League",
+    "equipes": [
+     "Liverpool",
+     "Coventry"
+    ],
+    "intitule": "Liverpool - Coventry",
+    "chaines": [
+     "Play Sports 2"
+    ]
+   },
+   {
+    "date": "2027-01-02",
+    "heure": "18:25",
+    "competition": "Premier League",
+    "equipes": [
+     "Bournemouth",
+     "Aston Villa"
+    ],
+    "intitule": "Bournemouth - Aston Villa",
+    "chaines": [
+     "Play Sports 1"
+    ]
+   },
+   {
+    "date": "2027-01-03",
+    "heure": "14:55",
+    "competition": "Premier League",
+    "equipes": [
+     "Chelsea",
+     "Newcastle"
+    ],
+    "intitule": "Chelsea - Newcastle",
+    "chaines": [
+     "Play Sports 1"
+    ]
+   },
+   {
+    "date": "2027-01-03",
+    "heure": "17:25",
+    "competition": "Premier League",
+    "equipes": [
+     "Man. City",
+     "Tottenham"
+    ],
+    "intitule": "Man. City - Tottenham",
+    "chaines": [
+     "Play Sports 1"
+    ]
+   },
+   {
+    "date": "2027-01-02",
+    "heure": "16:45",
+    "competition": "Ligue 1",
+    "equipes": [
+     "Brest",
+     "Marseille"
+    ],
+    "intitule": "Brest - Marseille",
+    "chaines": [
+     "DAZN 1"
+    ]
+   },
+   {
+    "date": "2027-01-03",
+    "heure": "14:45",
+    "competition": "Ligue 1",
+    "equipes": [
+     "Le Mans",
+     "Lyon"
+    ],
+    "intitule": "Le Mans - Lyon",
+    "chaines": [
+     "DAZN 2"
+    ]
+   },
+   {
+    "date": "2027-01-03",
+    "heure": "20:30",
+    "competition": "Ligue 1",
+    "equipes": [
+     "Lens",
+     "PSG"
+    ],
+    "intitule": "Lens - PSG",
+    "chaines": [
+     "DAZN 1"
+    ]
+   },
+   {
+    "date": "2027-01-02",
+    "heure": "17:55",
+    "competition": "Serie A",
+    "equipes": [
+     "Roma",
+     "Frosinone"
+    ],
+    "intitule": "Roma - Frosinone",
+    "chaines": [
+     "DAZN 2"
+    ]
+   },
+   {
+    "date": "2027-01-02",
+    "heure": "20:40",
+    "competition": "Serie A",
+    "equipes": [
+     "Monza",
+     "Milan"
+    ],
+    "intitule": "Monza - Milan",
+    "chaines": [
+     "DAZN 2"
+    ]
+   },
+   {
+    "date": "2027-01-03",
+    "heure": "12:25",
+    "competition": "Serie A",
+    "equipes": [
+     "Inter",
+     "Sassuolo"
+    ],
+    "intitule": "Inter - Sassuolo",
+    "chaines": [
+     "DAZN 1"
+    ]
+   },
+   {
+    "date": "2027-01-03",
+    "heure": "17:55",
+    "competition": "Serie A",
+    "equipes": [
+     "Parma",
+     "Napoli"
+    ],
+    "intitule": "Parma - Napoli",
+    "chaines": [
+     "DAZN 2"
+    ]
+   },
+   {
+    "date": "2027-01-03",
+    "heure": "20:40",
+    "competition": "Serie A",
+    "equipes": [
+     "Bologna",
+     "Juventus"
+    ],
+    "intitule": "Bologna - Juventus",
+    "chaines": [
+     "DAZN 2"
+    ]
+   },
+   {
+    "date": "2027-01-02",
+    "heure": "13:45",
+    "competition": "La Liga",
+    "equipes": [
+     "Rayo",
+     "Atlético"
+    ],
+    "intitule": "Rayo - Atlético",
+    "chaines": [
+     "DAZN 1"
+    ]
+   },
+   {
+    "date": "2027-01-02",
+    "heure": "20:45",
+    "competition": "La Liga",
+    "equipes": [
+     "Espanyol",
+     "Barcelona"
+    ],
+    "intitule": "Espanyol - Barcelona",
+    "chaines": [
+     "DAZN 1"
+    ]
+   },
+   {
+    "date": "2027-01-03",
+    "heure": "16:00",
+    "competition": "La Liga",
+    "equipes": [
+     "Real Madrid",
+     "Getafe"
+    ],
+    "intitule": "Real Madrid - Getafe",
+    "chaines": [
+     "DAZN 1"
     ]
    }
   ]
