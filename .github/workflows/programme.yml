@@ -37,7 +37,7 @@ jobs:
           playwright install --with-deps chromium
           python3 verifier_chaines.py
           
-        - name: Etat pour le module ON AIR
+      - name: Etat pour le module ON AIR
         if: always()
         run: |
           ETAT=ok
@@ -55,7 +55,7 @@ jobs:
           git diff --cached --quiet || (git commit -m "Mise à jour du programme" && git push)
 
       - name: Préparer la page
-        run: mkdir _site && cp index.html programme.js _site/ && (cp verification.js _site/ || true)
+        run: mkdir _site && cp index.html programme.js latest.json _site/ && (cp verification.js _site/ || true)
 
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
