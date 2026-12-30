@@ -2,11 +2,11 @@ window.PROGRAMME = {
  "sources": {
   "proximus": {
    "ok": true,
-   "lu_le": "2026-12-29T22:50+01:00"
+   "lu_le": "2026-12-30T11:13+01:00"
   },
   "telenet": {
    "ok": true,
-   "lu_le": "2026-12-29T22:50+01:00",
+   "lu_le": "2026-12-30T11:13+01:00",
    "jusqu_au": "2027-01-03"
   }
  },
@@ -119,40 +119,6 @@ window.PROGRAMME = {
   ]
  },
  "matchs": [
-  {
-   "date": "2026-12-29",
-   "heure": "20:25",
-   "competition": "Premier League",
-   "equipes": [
-    "Tottenham",
-    "Brighton"
-   ],
-   "intitule": "Tottenham - Brighton",
-   "proximus": [],
-   "telenet": [
-    {
-     "nom": "Play Sports 2",
-     "numero": 201
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "heure": "21:10",
-   "competition": "Premier League",
-   "equipes": [
-    "Everton",
-    "Man. City"
-   ],
-   "intitule": "Everton - Man. City",
-   "proximus": [],
-   "telenet": [
-    {
-     "nom": "Play Sports 1",
-     "numero": 200
-    }
-   ]
-  },
   {
    "date": "2026-12-30",
    "heure": "20:25",
@@ -2561,32 +2527,6 @@ window.PROGRAMME = {
    }
   ],
   "telenet": [
-   {
-    "date": "2026-12-29",
-    "heure": "20:25",
-    "competition": "Premier League",
-    "equipes": [
-     "Tottenham",
-     "Brighton"
-    ],
-    "intitule": "Tottenham - Brighton",
-    "chaines": [
-     "Play Sports 2"
-    ]
-   },
-   {
-    "date": "2026-12-29",
-    "heure": "21:10",
-    "competition": "Premier League",
-    "equipes": [
-     "Everton",
-     "Man. City"
-    ],
-    "intitule": "Everton - Man. City",
-    "chaines": [
-     "Play Sports 1"
-    ]
-   },
    {
     "date": "2026-12-30",
     "heure": "20:25",
