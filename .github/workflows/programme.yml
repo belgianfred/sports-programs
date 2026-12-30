@@ -36,7 +36,16 @@ jobs:
           pip install --quiet pypdf playwright
           playwright install --with-deps chromium
           python3 verifier_chaines.py
-
+          
+        - name: Etat pour le module ON AIR
+        if: always()
+        run: |
+          ETAT=ok
+          VAL=ok
+          if [ "${{ steps.lecture.outcome }}" != "success" ]; then ETAT=down; VAL=lecture; fi
+          if [ "${{ steps.chaines.outcome }}" != "success" ]; then ETAT=down; VAL=chaines; fi
+          printf '{"state":"%s","value":"%s","t":"%s"}' "$ETAT" "$VAL" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > latest.json
+          cat latest.json
       - name: Enregistrer le résultat
         run: |
           git config user.name "github-actions[bot]"
