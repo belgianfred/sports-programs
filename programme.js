@@ -2,11 +2,11 @@ window.PROGRAMME = {
  "sources": {
   "proximus": {
    "ok": true,
-   "lu_le": "2026-12-30T22:27+01:00"
+   "lu_le": "2026-12-31T12:06+01:00"
   },
   "telenet": {
    "ok": true,
-   "lu_le": "2026-12-30T22:27+01:00",
+   "lu_le": "2026-12-31T12:06+01:00",
    "jusqu_au": "2027-01-03"
   }
  },
@@ -119,74 +119,6 @@ window.PROGRAMME = {
   ]
  },
  "matchs": [
-  {
-   "date": "2026-12-30",
-   "heure": "20:25",
-   "competition": "Premier League",
-   "equipes": [
-    "Fulham",
-    "Arsenal"
-   ],
-   "intitule": "Fulham - Arsenal",
-   "proximus": [],
-   "telenet": [
-    {
-     "nom": "Play Sports 3",
-     "numero": 202
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "heure": "20:25",
-   "competition": "Premier League",
-   "equipes": [
-    "Man. United",
-    "Sunderland"
-   ],
-   "intitule": "Man. United - Sunderland",
-   "proximus": [],
-   "telenet": [
-    {
-     "nom": "Play Sports 1",
-     "numero": 200
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "heure": "21:10",
-   "competition": "Premier League",
-   "equipes": [
-    "Aston Villa",
-    "Liverpool"
-   ],
-   "intitule": "Aston Villa - Liverpool",
-   "proximus": [],
-   "telenet": [
-    {
-     "nom": "Play Sports 2",
-     "numero": 201
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "heure": "21:10",
-   "competition": "Premier League",
-   "equipes": [
-    "Ipswich",
-    "Chelsea"
-   ],
-   "intitule": "Ipswich - Chelsea",
-   "proximus": [],
-   "telenet": [
-    {
-     "nom": "Play Sports 4",
-     "numero": 203
-    }
-   ]
-  },
   {
    "date": "2027-01-01",
    "heure": "20:55",
@@ -2527,58 +2459,6 @@ window.PROGRAMME = {
    }
   ],
   "telenet": [
-   {
-    "date": "2026-12-30",
-    "heure": "20:25",
-    "competition": "Premier League",
-    "equipes": [
-     "Fulham",
-     "Arsenal"
-    ],
-    "intitule": "Fulham - Arsenal",
-    "chaines": [
-     "Play Sports 3"
-    ]
-   },
-   {
-    "date": "2026-12-30",
-    "heure": "20:25",
-    "competition": "Premier League",
-    "equipes": [
-     "Man. United",
-     "Sunderland"
-    ],
-    "intitule": "Man. United - Sunderland",
-    "chaines": [
-     "Play Sports 1"
-    ]
-   },
-   {
-    "date": "2026-12-30",
-    "heure": "21:10",
-    "competition": "Premier League",
-    "equipes": [
-     "Aston Villa",
-     "Liverpool"
-    ],
-    "intitule": "Aston Villa - Liverpool",
-    "chaines": [
-     "Play Sports 2"
-    ]
-   },
-   {
-    "date": "2026-12-30",
-    "heure": "21:10",
-    "competition": "Premier League",
-    "equipes": [
-     "Ipswich",
-     "Chelsea"
-    ],
-    "intitule": "Ipswich - Chelsea",
-    "chaines": [
-     "Play Sports 4"
-    ]
-   },
    {
     "date": "2027-01-01",
     "heure": "20:55",
