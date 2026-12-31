@@ -2,11 +2,11 @@ window.PROGRAMME = {
  "sources": {
   "proximus": {
    "ok": true,
-   "lu_le": "2026-12-31T12:06+01:00"
+   "lu_le": "2026-12-31T22:26+01:00"
   },
   "telenet": {
    "ok": true,
-   "lu_le": "2026-12-31T12:06+01:00",
+   "lu_le": "2026-12-31T22:26+01:00",
    "jusqu_au": "2027-01-03"
   }
  },
@@ -797,6 +797,42 @@ window.PROGRAMME = {
    "telenet": []
   },
   {
+   "date": "2027-01-12",
+   "heure": null,
+   "competition": "Coppa Italia",
+   "equipes": [
+    "AS Roma",
+    "Hellas Verona"
+   ],
+   "intitule": "AS Roma - Hellas Verona",
+   "proximus": [
+    {
+     "nom": "DAZN 1",
+     "nl": 121,
+     "fr": 371
+    }
+   ],
+   "telenet": []
+  },
+  {
+   "date": "2027-01-13",
+   "heure": null,
+   "competition": "Coppa Italia",
+   "equipes": [
+    "AC Milan",
+    "AC Monza"
+   ],
+   "intitule": "AC Milan - AC Monza",
+   "proximus": [
+    {
+     "nom": "DAZN 1",
+     "nl": 121,
+     "fr": 371
+    }
+   ],
+   "telenet": []
+  },
+  {
    "date": "2027-01-15",
    "heure": null,
    "competition": "Jupiler Pro League",
@@ -833,6 +869,60 @@ window.PROGRAMME = {
    "telenet": []
   },
   {
+   "date": "2027-01-15",
+   "heure": null,
+   "competition": "Serie A",
+   "equipes": [
+    "Parma Calcio",
+    "Inter"
+   ],
+   "intitule": "Parma Calcio - Inter",
+   "proximus": [
+    {
+     "nom": "DAZN 1",
+     "nl": 121,
+     "fr": 371
+    }
+   ],
+   "telenet": []
+  },
+  {
+   "date": "2027-01-15",
+   "heure": null,
+   "competition": "Serie A",
+   "equipes": [
+    "Atalanta Bergamo",
+    "AS Roma"
+   ],
+   "intitule": "Atalanta Bergamo - AS Roma",
+   "proximus": [
+    {
+     "nom": "DAZN 1",
+     "nl": 121,
+     "fr": 371
+    }
+   ],
+   "telenet": []
+  },
+  {
+   "date": "2027-01-15",
+   "heure": null,
+   "competition": "Ligue 1",
+   "equipes": [
+    "Olympique de Marseille",
+    "LOSC Lille"
+   ],
+   "intitule": "Olympique de Marseille - LOSC Lille",
+   "proximus": [
+    {
+     "nom": "DAZN 2",
+     "nl": 122,
+     "fr": 372
+    }
+   ],
+   "telenet": []
+  },
+  {
    "date": "2027-01-16",
    "heure": null,
    "competition": "Jupiler Pro League",
@@ -846,6 +936,78 @@ window.PROGRAMME = {
      "nom": "DAZN Pro League 1",
      "nl": 111,
      "fr": 361
+    }
+   ],
+   "telenet": []
+  },
+  {
+   "date": "2027-01-16",
+   "heure": null,
+   "competition": "La Liga",
+   "equipes": [
+    "Atlético de Madrid",
+    "Real Sociedad"
+   ],
+   "intitule": "Atlético de Madrid - Real Sociedad",
+   "proximus": [
+    {
+     "nom": "DAZN 1",
+     "nl": 121,
+     "fr": 371
+    }
+   ],
+   "telenet": []
+  },
+  {
+   "date": "2027-01-16",
+   "heure": null,
+   "competition": "La Liga",
+   "equipes": [
+    "Malaga CF",
+    "Real Madrid"
+   ],
+   "intitule": "Malaga CF - Real Madrid",
+   "proximus": [
+    {
+     "nom": "DAZN 2",
+     "nl": 122,
+     "fr": 372
+    }
+   ],
+   "telenet": []
+  },
+  {
+   "date": "2027-01-16",
+   "heure": null,
+   "competition": "Serie A",
+   "equipes": [
+    "SSC Napoli",
+    "ACF Fiorentina"
+   ],
+   "intitule": "SSC Napoli - ACF Fiorentina",
+   "proximus": [
+    {
+     "nom": "DAZN 1",
+     "nl": 121,
+     "fr": 371
+    }
+   ],
+   "telenet": []
+  },
+  {
+   "date": "2027-01-16",
+   "heure": null,
+   "competition": "Ligue 1",
+   "equipes": [
+    "Angers SCO",
+    "Paris SG"
+   ],
+   "intitule": "Angers SCO - Paris SG",
+   "proximus": [
+    {
+     "nom": "DAZN 2",
+     "nl": 122,
+     "fr": 372
     }
    ],
    "telenet": []
@@ -990,6 +1152,60 @@ window.PROGRAMME = {
      "nom": "DAZN Pro League 2",
      "nl": 112,
      "fr": 362
+    }
+   ],
+   "telenet": []
+  },
+  {
+   "date": "2027-01-17",
+   "heure": null,
+   "competition": "La Liga",
+   "equipes": [
+    "FC Barcelona",
+    "Elche CF"
+   ],
+   "intitule": "FC Barcelona - Elche CF",
+   "proximus": [
+    {
+     "nom": "DAZN 1",
+     "nl": 121,
+     "fr": 371
+    }
+   ],
+   "telenet": []
+  },
+  {
+   "date": "2027-01-17",
+   "heure": null,
+   "competition": "Serie A",
+   "equipes": [
+    "AC Milan",
+    "Torino FC"
+   ],
+   "intitule": "AC Milan - Torino FC",
+   "proximus": [
+    {
+     "nom": "DAZN 2",
+     "nl": 122,
+     "fr": 372
+    }
+   ],
+   "telenet": []
+  },
+  {
+   "date": "2027-01-17",
+   "heure": null,
+   "competition": "Serie A",
+   "equipes": [
+    "Juventus FC",
+    "Genoa CFC"
+   ],
+   "intitule": "Juventus FC - Genoa CFC",
+   "proximus": [
+    {
+     "nom": "DAZN 2",
+     "nl": 122,
+     "fr": 372
     }
    ],
    "telenet": []
@@ -1938,6 +2154,32 @@ window.PROGRAMME = {
     ]
    },
    {
+    "date": "2027-01-12",
+    "heure": null,
+    "competition": "Coppa Italia",
+    "equipes": [
+     "AS Roma",
+     "Hellas Verona"
+    ],
+    "intitule": "AS Roma - Hellas Verona",
+    "chaines": [
+     "DAZN 1"
+    ]
+   },
+   {
+    "date": "2027-01-13",
+    "heure": null,
+    "competition": "Coppa Italia",
+    "equipes": [
+     "AC Milan",
+     "AC Monza"
+    ],
+    "intitule": "AC Milan - AC Monza",
+    "chaines": [
+     "DAZN 1"
+    ]
+   },
+   {
     "date": "2027-01-15",
     "heure": null,
     "competition": "Jupiler Pro League",
@@ -1964,6 +2206,45 @@ window.PROGRAMME = {
     ]
    },
    {
+    "date": "2027-01-15",
+    "heure": null,
+    "competition": "Serie A",
+    "equipes": [
+     "Parma Calcio",
+     "Inter"
+    ],
+    "intitule": "Parma Calcio - Inter",
+    "chaines": [
+     "DAZN 1"
+    ]
+   },
+   {
+    "date": "2027-01-15",
+    "heure": null,
+    "competition": "Serie A",
+    "equipes": [
+     "Atalanta Bergamo",
+     "AS Roma"
+    ],
+    "intitule": "Atalanta Bergamo - AS Roma",
+    "chaines": [
+     "DAZN 1"
+    ]
+   },
+   {
+    "date": "2027-01-15",
+    "heure": null,
+    "competition": "Ligue 1",
+    "equipes": [
+     "Olympique de Marseille",
+     "LOSC Lille"
+    ],
+    "intitule": "Olympique de Marseille - LOSC Lille",
+    "chaines": [
+     "DAZN 2"
+    ]
+   },
+   {
     "date": "2027-01-16",
     "heure": null,
     "competition": "Jupiler Pro League",
@@ -1974,6 +2255,58 @@ window.PROGRAMME = {
     "intitule": "Lommel SK - RSC Anderlecht",
     "chaines": [
      "DAZN Pro League 1"
+    ]
+   },
+   {
+    "date": "2027-01-16",
+    "heure": null,
+    "competition": "La Liga",
+    "equipes": [
+     "Atlético de Madrid",
+     "Real Sociedad"
+    ],
+    "intitule": "Atlético de Madrid - Real Sociedad",
+    "chaines": [
+     "DAZN 1"
+    ]
+   },
+   {
+    "date": "2027-01-16",
+    "heure": null,
+    "competition": "La Liga",
+    "equipes": [
+     "Malaga CF",
+     "Real Madrid"
+    ],
+    "intitule": "Malaga CF - Real Madrid",
+    "chaines": [
+     "DAZN 2"
+    ]
+   },
+   {
+    "date": "2027-01-16",
+    "heure": null,
+    "competition": "Serie A",
+    "equipes": [
+     "SSC Napoli",
+     "ACF Fiorentina"
+    ],
+    "intitule": "SSC Napoli - ACF Fiorentina",
+    "chaines": [
+     "DAZN 1"
+    ]
+   },
+   {
+    "date": "2027-01-16",
+    "heure": null,
+    "competition": "Ligue 1",
+    "equipes": [
+     "Angers SCO",
+     "Paris SG"
+    ],
+    "intitule": "Angers SCO - Paris SG",
+    "chaines": [
+     "DAZN 2"
     ]
    },
    {
@@ -2078,6 +2411,45 @@ window.PROGRAMME = {
     "intitule": "SV Zulte Waregem - OH Leuven",
     "chaines": [
      "DAZN Pro League 2"
+    ]
+   },
+   {
+    "date": "2027-01-17",
+    "heure": null,
+    "competition": "La Liga",
+    "equipes": [
+     "FC Barcelona",
+     "Elche CF"
+    ],
+    "intitule": "FC Barcelona - Elche CF",
+    "chaines": [
+     "DAZN 1"
+    ]
+   },
+   {
+    "date": "2027-01-17",
+    "heure": null,
+    "competition": "Serie A",
+    "equipes": [
+     "AC Milan",
+     "Torino FC"
+    ],
+    "intitule": "AC Milan - Torino FC",
+    "chaines": [
+     "DAZN 2"
+    ]
+   },
+   {
+    "date": "2027-01-17",
+    "heure": null,
+    "competition": "Serie A",
+    "equipes": [
+     "Juventus FC",
+     "Genoa CFC"
+    ],
+    "intitule": "Juventus FC - Genoa CFC",
+    "chaines": [
+     "DAZN 2"
     ]
    },
    {
