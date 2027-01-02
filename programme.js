@@ -2,11 +2,11 @@ window.PROGRAMME = {
  "sources": {
   "proximus": {
    "ok": true,
-   "lu_le": "2027-01-01T22:42+01:00"
+   "lu_le": "2027-01-02T11:29+01:00"
   },
   "telenet": {
    "ok": true,
-   "lu_le": "2027-01-01T22:42+01:00",
+   "lu_le": "2027-01-02T11:29+01:00",
    "jusqu_au": "2027-01-03"
   }
  },
@@ -119,23 +119,6 @@ window.PROGRAMME = {
   ]
  },
  "matchs": [
-  {
-   "date": "2027-01-01",
-   "heure": "20:55",
-   "competition": "Premier League",
-   "equipes": [
-    "Leeds",
-    "Everton"
-   ],
-   "intitule": "Leeds - Everton",
-   "proximus": [],
-   "telenet": [
-    {
-     "nom": "Play Sports 1",
-     "numero": 200
-    }
-   ]
-  },
   {
    "date": "2027-01-02",
    "heure": "13:25",
@@ -2831,19 +2814,6 @@ window.PROGRAMME = {
    }
   ],
   "telenet": [
-   {
-    "date": "2027-01-01",
-    "heure": "20:55",
-    "competition": "Premier League",
-    "equipes": [
-     "Leeds",
-     "Everton"
-    ],
-    "intitule": "Leeds - Everton",
-    "chaines": [
-     "Play Sports 1"
-    ]
-   },
    {
     "date": "2027-01-02",
     "heure": "13:25",
